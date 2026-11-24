@@ -44,7 +44,7 @@ The "decisive moment" here isn't just about timing—it's about the alignment of
 
 Moving to Shinjuku, Tokyo, this image explores the atmospheric possibilities of Leica's legendary Noctilux lens. Simulating a Leica M10-P with a 50mm f/0.95 Noctilux wide open, the image creates extremely shallow depth of field with beautiful bokeh balls from neon signs reflected in wet pavement.
 
-A salaryman waits under glowing kanji signs, steam rising from a nearby ramen shop. The composition layers foreground reflection, mid-ground subject, and background neon glow to create depth and atmosphere. The color palette emphasizes cool blues and magentas with warm convenience store yellows—a classic Tokyo night aesthetic captured with Leica's cinematic sensibility.
+A salaryman waits under glowing kanji signs, steam rising from a nearby ramen shop. The composition layers foreground reflection, mid-ground subject, and background neon glow to create depth and atmosphere. The color palette emphasizes cool blues and magentas with warm convenience store yellows—a classic Tokyo night aesthetic captured with Leica's cARCKHÉtic sensibility.
 
 ### Image 3: New York City Candid
 
@@ -71,7 +71,7 @@ Each prompt specified exact equipment:
 Different film stocks were simulated:
 
 - Kodak Portra 400 for Paris (natural skin tones, fine grain)
-- Cinestill 800T for Tokyo (halation, cinematic look)
+- Cinestill 800T for Tokyo (halation, cARCKHÉtic look)
 - Kodak Ektar 100 for NYC (vibrant colors, fine grain)
 
 ### Composition Principles

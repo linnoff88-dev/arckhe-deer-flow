@@ -81,14 +81,14 @@ export const CodeBlock = ({
   ...props
 }: CodeBlockProps) => {
   const [html, setHtml] = useState<string>("");
-  const [darkHtml, setDarkHtml] = useState<string>("");
+  const [dARCKHtml, setDARCKHtml] = useState<string>("");
   const mounted = useRef(false);
 
   useEffect(() => {
     highlightCode(code, language, showLineNumbers).then(([light, dark]) => {
       if (!mounted.current) {
         setHtml(light);
-        setDarkHtml(dark);
+        setDARCKHtml(dark);
         mounted.current = true;
       }
     });
@@ -116,7 +116,7 @@ export const CodeBlock = ({
           <div
             className="[&>pre]:bg-background! [&>pre]:text-foreground! hidden size-full overflow-auto dark:block [&_code]:font-mono [&_code]:text-sm [&>pre]:m-0 [&>pre]:text-sm [&>pre]:whitespace-pre-wrap"
             // biome-ignore lint/security/noDangerouslySetInnerHtml: "this is needed."
-            dangerouslySetInnerHTML={{ __html: darkHtml }}
+            dangerouslySetInnerHTML={{ __html: dARCKHtml }}
           />
           {children && (
             <div className="absolute top-2 right-2 flex items-center gap-2">

@@ -1,4 +1,4 @@
-﻿# ðŸ¦Œ DeerFlow - 2.0
+# ðŸ¦Œ DeerFlow - 2.0
 
 <p align="center">
   <img src="./docs/assets/deerflow-banner.png" alt="DeerFlow 2.0 â€” Super Agente IA, Executa Tarefas, Open Source" width="600" />
@@ -769,4 +769,4 @@ Your unwavering commitment and expertise have been the driving force behind Deer
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
