@@ -15,10 +15,10 @@ Ollama como default e usa os remotos quando precisar de mais qualidade.
 | Velocidade | Depende da GPU | Tipicamente mais rápido que 70B local |
 | Custo | Zero | Consome quota da assinatura ChatGPT / Claude |
 | Privacidade | 100% local | Sai para OpenAI / Anthropic |
-| Internet | Não precisa | Precisa |
+| Internet | Nêo precisa | Precisa |
 | Rate limits | Só da GPU | Limites por dia/semana da conta |
 
-**Recomendação**: mantenha `qwen3-moe` (Ollama) como default e habilite
+**Recomendaçêo**: mantenha `qwen3-moe` (Ollama) como default e habilite
 Codex/Claude como opções secundárias para tarefas onde o salto de qualidade
 vale o custo. Troque no dropdown do frontend ou force por **custom agent**.
 
@@ -42,7 +42,7 @@ vale o custo. Troque no dropdown do frontend ou force por **custom agent**.
 
 ## Como o DeerFlow encontra as credenciais
 
-**Você não precisa configurar montagem de volume** — o
+**Você nêo precisa configurar montagem de volume** — o
 `docker/docker-compose.yaml` já declara:
 
 ```yaml
@@ -72,9 +72,9 @@ O `CodexChatModel` lê de `~/.codex/auth.json` direto.
 
 ---
 
-## Configuração no `config.yaml`
+## Configuraçêo no `config.yaml`
 
-Adicione os modelos desejados na seção `models:`. Exemplos funcionais:
+Adicione os modelos desejados na seçêo `models:`. Exemplos funcionais:
 
 ### Claude Sonnet 4.6 via Claude Code
 
@@ -113,7 +113,7 @@ Adicione os modelos desejados na seção `models:`. Exemplos funcionais:
   supports_thinking: true
 ```
 
-Depois de editar, reinicie o gateway para recarregar a configuração:
+Depois de editar, reinicie o gateway para recarregar a configuraçêo:
 
 ```bash
 docker restart deer-flow-gateway
@@ -147,7 +147,7 @@ model: qwen-agentic-72b    # este agente sempre roda local
 model: claude-sonnet       # equilibrio qualidade/custo
 ```
 
-Assim você controla custo e qualidade **por tipo de tarefa**, não por
+Assim você controla custo e qualidade **por tipo de tarefa**, nêo por
 clique de dropdown.
 
 ---
@@ -158,7 +158,7 @@ O `config.yaml` deste setup aponta `title.model_name` e
 `summarization.model_name` para `llama3.2-fast` (Ollama). Isso significa:
 
 - Tarefas administrativas (gerar título da conversa, resumir histórico
-  quando o contexto estoura) **não consomem quota** de Claude / Codex
+  quando o contexto estoura) **nêo consomem quota** de Claude / Codex
 - Só a resposta principal usa o modelo que você selecionou no dropdown
 
 Esse design mantém o custo baixo mesmo quando você usa Claude Opus no chat.
@@ -196,7 +196,7 @@ ANTHROPIC_BILLING_HEADER=x-anthropic-billing-header: cc_version=...
 ### `model not found` no GPT-5 (Codex)
 
 O endpoint do Codex CLI só aceita modelos que a sua conta tem acesso.
-Se `gpt-5` não funcionar, teste:
+Se `gpt-5` nêo funcionar, teste:
 
 - `gpt-5-codex`
 - `gpt-5.4`
@@ -223,7 +223,7 @@ docker exec deer-flow-gateway curl -sI https://api.anthropic.com | head
 docker exec deer-flow-gateway curl -sI https://chatgpt.com | head
 ```
 
-Se falhar, o container não está alcançando a internet — checar rede
+Se falhar, o container nêo está alcançando a internet — checar rede
 Docker e DNS.
 
 ---
@@ -235,5 +235,5 @@ Docker e DNS.
 | `~/.codex/auth.json`       | `/root/.codex/auth.json`  | `CodexChatModel` |
 | `~/.claude/.credentials.json` | `/root/.claude/.credentials.json` | `ClaudeChatModel` |
 
-Os dois são montados **read-only** — o DeerFlow nunca escreve nesses
+Os dois sêo montados **read-only** — o DeerFlow nunca escreve nesses
 arquivos, só lê.

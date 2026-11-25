@@ -8,7 +8,7 @@ documento explica os três e mostra como criar cada um.
 
 ## 1. Lead Agent — o agente principal
 
-É o agente que sempre roda quando você começa uma conversa. Você não "cria" —
+É o agente que sempre roda quando você começa uma conversa. Você nêo "cria" —
 você **configura**. Toda a parte do `config.yaml` na raiz do projeto
 (modelos, tools, middleware, memória, summarization) define como ele se
 comporta.
@@ -32,7 +32,7 @@ Esse arquivo é injetado no system prompt de **todos** os agentes
 
 É um agente com **personalidade própria** (SOUL.md), modelo opcional, skills
 restritas e prompt customizado. Continua rodando dentro do lead agent do
-DeerFlow — você não está construindo um agente do zero, está criando uma
+DeerFlow — você nêo está construindo um agente do zero, está criando uma
 **persona especializada**.
 
 Cada custom agent vive em:
@@ -41,7 +41,7 @@ Cada custom agent vive em:
 backend/.deer-flow/agents/{nome-do-agente}/
 ├── config.yaml       # modelo, skills permitidas, tools
 ├── SOUL.md           # personalidade / identidade
-├── USER.md           # opcional — descrição pro usuário
+├── USER.md           # opcional — descriçêo pro usuário
 └── memory.json       # memória per-agent
 ```
 
@@ -82,7 +82,7 @@ docker restart deer-flow-gateway
 Depois, ao começar uma conversa, selecione o agente no dropdown — o SOUL.md
 dele é injetado no system prompt junto com o lead_agent prompt.
 
-### Jeito 2 — Na mão, via filesystem
+### Jeito 2 — Na mêo, via filesystem
 
 Útil para versionar no git (backup) ou automatizar. Crie os arquivos
 diretamente:
@@ -99,21 +99,21 @@ Exemplo de `SOUL.md`:
 Você é um assistente jurídico especializado em direito brasileiro.
 
 ## Valores
-- Sempre cite fontes (lei, artigo, decisão judicial)
+- Sempre cite fontes (lei, artigo, decisêo judicial)
 - Nunca invente jurisprudência
-- Quando não souber, diga "não sei" e sugira onde procurar
+- Quando nêo souber, diga "nêo sei" e sugira onde procurar
 
 ## Estilo
 - Respostas objetivas em PT-BR
 - Linguagem formal mas acessível
-- Estrutura: Conclusão → Fundamentação → Fontes
+- Estrutura: Conclusêo → Fundamentaçêo → Fontes
 ```
 
 Exemplo de `config.yaml` do agente (opcional — tudo é opcional):
 
 ```yaml
 # backend/.deer-flow/agents/meu-agente/config.yaml
-model: qwen-agentic-72b        # força modelo específico (senão herda)
+model: qwen-agentic-72b        # força modelo específico (senêo herda)
 skills:                         # null = todas / [] = nenhuma / lista = só essas
   - deep-research
   - systematic-literature-review
@@ -140,28 +140,28 @@ Ele vai gerar o SOUL.md e salvar via tool automaticamente.
 
 ## 3. Subagent — tarefas delegadas em runtime
 
-Não são agentes "que você cria" — são workers que o lead_agent invoca no meio
+Nêo sêo agentes "que você cria" — sêo workers que o lead_agent invoca no meio
 de uma conversa complexa via a tool `task(description, prompt, subagent_type)`.
 
 DeerFlow vem com **2 built-in**:
 
-| Nome              | Descrição                                       |
+| Nome              | Descriçêo                                       |
 |-------------------|-------------------------------------------------|
 | `general-purpose` | Tem todas as tools (menos `task`), faz qualquer coisa |
 | `bash`            | Especialista em comandos shell                  |
 
 Ativa com `subagent_enabled: true` no runtime config (ou implicitamente via
 plan mode). Limite de **3 subagents concorrentes**, timeout de **15 minutos**
-por padrão (configurável em `config.yaml` → `subagents`).
+por padrêo (configurável em `config.yaml` → `subagents`).
 
 **Criar novos subagents** exige mexer no código do harness em
-`packages/harness/deerflow/subagents/builtins/` — não dá pela UI. Só faça isso
+`packages/harness/deerflow/subagents/builtins/` — nêo dá pela UI. Só faça isso
 se quiser ampliar a capacidade do harness. Para 99% dos casos, os 2 built-in
 bastam e você customiza o comportamento via **custom agent + skill**.
 
 ---
 
-## Recomendação: por onde começar
+## Recomendaçêo: por onde começar
 
 Crie **2–3 custom agents** via UI, cada um com SOUL.md bem específico:
 
@@ -172,8 +172,8 @@ Crie **2–3 custom agents** via UI, cada um com SOUL.md bem específico:
    - Testes primeiro, perguntar antes de mudar arquitetura
    - Força modelo `qwen-agentic-72b` (ou `claude-opus` se quiser qualidade máxima)
 
-3. **`escritor`** — SOUL focado em redação PT-BR
-   - Estilo conversacional, evitar jargão
+3. **`escritor`** — SOUL focado em redaçêo PT-BR
+   - Estilo conversacional, evitar jargêo
    - Força modelo `qwen3-moe` (rápido, local)
 
 Depois experimente trocar entre eles no dropdown de agente do workspace e veja
@@ -202,7 +202,7 @@ model: qwen-agentic-72b     # sempre local, zero custo externo
 model: claude-sonnet        # equilíbrio custo/qualidade
 ```
 
-O nome usado no `model:` deve bater com o `name:` declarado na seção `models:`
+O nome usado no `model:` deve bater com o `name:` declarado na seçêo `models:`
 do `config.yaml` principal. Para habilitar os provedores baseados em
 Codex CLI e Claude Code, veja
 [`modelos-remotos.md`](./modelos-remotos.md).
@@ -214,15 +214,15 @@ Codex CLI e Claude Code, veja
 O SOUL.md é o prompt de sistema do agente. O que funciona bem:
 
 - **Uma identidade clara** nas primeiras linhas ("Você é um X especializado em Y")
-- **Regras negativas explícitas** ("Nunca faça Z", "Não use W")
+- **Regras negativas explícitas** ("Nunca faça Z", "Nêo use W")
 - **Formato de resposta esperado** (lista, markdown, sem código, etc.)
 - **Exemplos** de respostas boas e ruins, se o comportamento for sutil
 
-O que **não** ajuda:
+O que **nêo** ajuda:
 
 - Listas enormes de capacidades genéricas ("você pode fazer X, Y, Z...")
 - Instruções contraditórias (o modelo vai escolher uma aleatoriamente)
-- Repetir coisas que já estão no lead prompt do DeerFlow
+- Repetir coisas que já estêo no lead prompt do DeerFlow
 
 ---
 
@@ -230,7 +230,7 @@ O que **não** ajuda:
 
 | Arquivo                                    | Serve para                              |
 |--------------------------------------------|-----------------------------------------|
-| `config.yaml` (raiz)                       | Configuração global (modelos, tools, etc.) |
+| `config.yaml` (raiz)                       | Configuraçêo global (modelos, tools, etc.) |
 | `config.yaml` → `agents_api.enabled`       | Liga/desliga API de agentes (precisa ser `true`) |
 | `backend/.deer-flow/USER.md`               | Perfil global — injetado em todos os agentes |
 | `backend/.deer-flow/agents/{nome}/SOUL.md` | Personalidade do custom agent           |

@@ -1,6 +1,6 @@
-# Resumo — instalação rápida deste setup
+# Resumo — instalaçêo rápida deste setup
 
-Versão curta para reinstalar ou recriar o ambiente em outra máquina.
+Versêo curta para reinstalar ou recriar o ambiente em outra máquina.
 Para o passo a passo com contexto e troubleshooting, veja
 [`instalacao-passo-a-passo.md`](./instalacao-passo-a-passo.md).
 
@@ -23,12 +23,12 @@ cd deer-flow
 
 # 3. baixar modelos no Ollama
 ollama pull qwen3.5:35b-a3b
-ollama pull qwen-agentic:latest      # se quiser a versão 72B
+ollama pull qwen-agentic:latest      # se quiser a versêo 72B
 ollama pull deepseek-r1:14b
 ollama pull llama3.2:latest
 
-# 4. configuração
-cp config.example.yaml config.yaml   # depois editar (ver seção abaixo)
+# 4. configuraçêo
+cp config.example.yaml config.yaml   # depois editar (ver seçêo abaixo)
 touch .env                           # vazio — sem API keys neste setup
 cp frontend/.env.example frontend/.env
 
@@ -47,11 +47,11 @@ make up-pro
 
 ---
 
-## Arquivos de configuração — onde estão
+## Arquivos de configuraçêo — onde estêo
 
 | Arquivo                                     | Para que serve                                      |
 |---------------------------------------------|-----------------------------------------------------|
-| `config.yaml` (raiz)                        | Configuração principal: modelos, tools, sandbox, memória, subagents, checkpointer |
+| `config.yaml` (raiz)                        | Configuraçêo principal: modelos, tools, sandbox, memória, subagents, checkpointer |
 | `.env` (raiz)                               | Secrets / API keys e tracing (LangSmith, Langfuse)  |
 | `frontend/.env`                             | Variáveis de ambiente do Next.js (defaults funcionam) |
 | `backend/pyproject.toml`                    | Dependências Python do backend (inclui `langchain-ollama`) |
@@ -64,7 +64,7 @@ make up-pro
 | `backend/.deer-flow/threads/{id}/`          | Arquivos de cada thread                             |
 | `skills/public/`                            | Skills que vêm com o DeerFlow                       |
 | `skills/custom/`                            | Skills customizadas (gitignored)                    |
-| `docker/docker-compose.yaml`                | Composição dos containers em produção               |
+| `docker/docker-compose.yaml`                | Composiçêo dos containers em produçêo               |
 
 ---
 
@@ -146,7 +146,7 @@ tar czf deerflow-backup-$(date +%F).tgz \
 DeerFlow pode usar suas credenciais já autenticadas de **Codex CLI** e
 **Claude Code** como provedores adicionais — sem API key no `.env`.
 O `docker-compose.yaml` já monta `~/.codex` e `~/.claude` nos containers
-como read-only, então é só adicionar os modelos no `config.yaml`:
+como read-only, entêo é só adicionar os modelos no `config.yaml`:
 
 ```yaml
 - name: claude-sonnet
@@ -180,7 +180,7 @@ Detalhes, troubleshooting e como forçar modelo por custom agent: veja
 ## Observações importantes
 
 - **Ollama em 0.0.0.0:11434** — se estiver só em `127.0.0.1`, o container
-  do gateway não alcança. Configurar via
+  do gateway nêo alcança. Configurar via
   `systemctl edit ollama` → `[Service]` → `Environment="OLLAMA_HOST=0.0.0.0:11434"`.
 
 - **`agents_api.enabled: true`** — sem isso, a UI em `/workspace/agents`
@@ -192,10 +192,10 @@ Detalhes, troubleshooting e como forçar modelo por custom agent: veja
   `extra_hosts: ["host.docker.internal:host-gateway"]`.
 
 - **`make dev` vs `make up-pro`** — `make dev` roda no host sem Docker
-  (bom para dev), `make up-pro` roda em containers Docker (produção).
+  (bom para dev), `make up-pro` roda em containers Docker (produçêo).
   Para "no ar", use `make up-pro`.
 
-- **Acesso LAN** — o nginx escuta em `0.0.0.0:2026`, então qualquer
+- **Acesso LAN** — o nginx escuta em `0.0.0.0:2026`, entêo qualquer
   IP da máquina na LAN alcança. Para acesso de outra máquina na rede,
   use `http://IP-DO-SERVIDOR:2026`.
 
@@ -215,4 +215,4 @@ Detalhes, troubleshooting e como forçar modelo por custom agent: veja
   (em `backend/docs/`)
 - `docs/ARCHITECTURE.md` — arquitetura interna do DeerFlow
   (em `backend/docs/`)
-- `README.md` — documentação upstream do projeto
+- `README.md` — documentaçêo upstream do projeto

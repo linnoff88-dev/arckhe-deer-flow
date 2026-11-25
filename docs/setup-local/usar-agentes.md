@@ -8,9 +8,9 @@ sozinhos (canais IM, cron, API externa), veja
 
 ---
 
-## Agente vs. modelo — não confunda
+## Agente vs. modelo — nêo confunda
 
-Esses dois conceitos são independentes e você pode misturá-los livremente:
+Esses dois conceitos sêo independentes e você pode misturá-los livremente:
 
 - **Agente** = persona. É o SOUL.md + skills permitidas + prompt. Define
   **quem** está respondendo (como pensa, que regras segue, que estilo usa).
@@ -25,8 +25,8 @@ Combinações possíveis:
 | `coder`           | `claude-opus`      | Code reviewer com o modelo mais capaz            |
 | `coder`           | `qwen-agentic-72b` | Code reviewer 100% local, zero custo externo     |
 | `pesquisador`     | `claude-sonnet`    | Research com boa qualidade e custo moderado      |
-| `escritor`        | `qwen3-moe`        | Redação rápida, local                            |
-| `escritor`        | `gemma4-31b`       | Redação em PT-BR, geração de texto fluente       |
+| `escritor`        | `qwen3-moe`        | Redaçêo rápida, local                            |
+| `escritor`        | `gemma4-31b`       | Redaçêo em PT-BR, geraçêo de texto fluente       |
 
 Se o custom agent tem `model:` declarado no próprio `config.yaml` (em
 `backend/.deer-flow/agents/{nome}/config.yaml`), esse valor **sobrepõe**
@@ -58,14 +58,14 @@ reativo" em "agente que trabalha sozinho por muito tempo":
 | **Plan Mode**              | Liga o `TodoListMiddleware` — agente quebra a tarefa em todos, marca `in_progress`, executa, marca `done`, pega o próximo | Tarefas com 3+ etapas                     |
 | **Subagents** (task tool)  | Habilita a tool `task()` — lead agent delega para sub-workers que rodam em paralelo                  | Tarefas paralelizáveis                    |
 
-**Regra prática**: para tarefas triviais (pergunta simples, tradução
+**Regra prática**: para tarefas triviais (pergunta simples, traduçêo
 curta) deixe tudo desligado — mais rápido e barato. Para tarefas
 pesadas (pesquisa, análise de múltiplos arquivos, relatório), ligue os
 três.
 
 ---
 
-## Anatomia de uma sessão "agente trabalhando sozinho"
+## Anatomia de uma sessêo "agente trabalhando sozinho"
 
 Exemplo real. Você digita:
 
@@ -94,22 +94,22 @@ Com **Plan Mode + Subagents ligados**, o lead agent vai:
 5. **Apresentar** — chama `present_files` para te mostrar
    `tributario.md`.
 
-Durante tudo isso você fica **olhando o progresso no frontend**. Não
+Durante tudo isso você fica **olhando o progresso no frontend**. Nêo
 precisa dar OK em cada passo — é o que a maioria das pessoas quer dizer
 com "agente funcionando sozinho".
 
 ---
 
-## Quando o agente para e pede confirmação
+## Quando o agente para e pede confirmaçêo
 
 O DeerFlow tem um middleware chamado `ClarificationMiddleware` que
 intercepta chamadas à tool `ask_clarification`. O agente **só pausa e
-espera** você se ele próprio julgar que não pode continuar sem mais
+espera** você se ele próprio julgar que nêo pode continuar sem mais
 input — por exemplo:
 
 - *"Você quer salvar como PDF ou Markdown?"*
 - *"Qual das duas versões do arquivo devo usar?"*
-- *"O diretório X não existe — posso criar?"*
+- *"O diretório X nêo existe — posso criar?"*
 
 Fora disso, ele segue até uma destas condições:
 
@@ -124,7 +124,7 @@ Fora disso, ele segue até uma destas condições:
 
 No frontend, você pode anexar arquivos ao chat:
 
-- **Imagens** (PNG, JPG, WebP) — só são enviadas ao modelo se o
+- **Imagens** (PNG, JPG, WebP) — só sêo enviadas ao modelo se o
   **modelo suporta vision** (`supports_vision: true` no `config.yaml`).
   Nos modelos deste setup: `claude-sonnet`, `claude-opus`, `gemma4-31b`.
 - **PDFs**, **Word**, **PowerPoint**, **Excel** — convertidos
@@ -150,7 +150,7 @@ agente acumula **fatos sobre você** entre conversas:
 Você pode ver e editar a memória pela UI (há uma página `/workspace/memory`
 ou similar) ou direto no arquivo `backend/.deer-flow/memory.json`.
 
-**Cuidado**: memória não é registro literal — é uma síntese que o LLM
+**Cuidado**: memória nêo é registro literal — é uma síntese que o LLM
 extrai das conversas. Ela pode conter interpretações erradas. Revise
 periodicamente.
 
@@ -163,9 +163,9 @@ o novo modelo pega a conversa de onde parou (o histórico é o mesmo). Útil
 para:
 
 - Começar com `qwen3-moe` (rápido) para entender o problema
-- Trocar para `claude-opus` quando precisar de precisão na resposta final
+- Trocar para `claude-opus` quando precisar de precisêo na resposta final
 
-A memória e os arquivos da thread são compartilhados — nada se perde.
+A memória e os arquivos da thread sêo compartilhados — nada se perde.
 
 ---
 
@@ -179,7 +179,7 @@ A memória e os arquivos da thread são compartilhados — nada se perde.
 | Agente pausar para perguntar algo          | Ele chama `ask_clarification` (automático)          |
 | Forçar modelo por agente                   | `model:` no `backend/.deer-flow/agents/{nome}/config.yaml` |
 | Mandar uma imagem                          | Anexar no chat (modelo precisa de `supports_vision`) |
-| Mandar um PDF / Word / PPT / Excel         | Anexar — conversão para markdown é automática       |
+| Mandar um PDF / Word / PPT / Excel         | Anexar — conversêo para markdown é automática       |
 | Ver/editar a memória                       | Página Memory no frontend ou `backend/.deer-flow/memory.json` |
 
 ---

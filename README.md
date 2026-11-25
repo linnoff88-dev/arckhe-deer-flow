@@ -1,24 +1,24 @@
-# ðŸ¦Œ DeerFlow - 2.0
+# ê°Å¸Â¦Å DeerFlow - 2.0
 
 <p align="center">
-  <img src="./docs/assets/deerflow-banner.png" alt="DeerFlow 2.0 â€” Super Agente IA, Executa Tarefas, Open Source" width="600" />
+  <img src="./docs/assets/deerflow-banner.png" alt="DeerFlow 2.0 ê¢â¬â Super Agente IA, Executa Tarefas, Open Source" width="600" />
 </p>
 
-English | [ä¸­æ–‡](./README_zh.md) | [æ—¥æœ¬èªž](./README_ja.md) | [FranÃ§ais](./README_fr.md) | [Ð ÑƒÑÑÐºÐ¸Ð¹](./README_ru.md)
+English | [äÂ¸Â­ê¦ââ¡](./README_zh.md) | [ê¦âÂ¥ê¦ÅÂ¬ê¨ÂªÅ¾](./README_ja.md) | [FranêÂ§ais](./README_fr.md) | [êÂ êÆêÂêÂêÂºêÂ¸êÂ¹](./README_ru.md)
 
 [![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)](./backend/pyproject.toml)
 [![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?logo=node.js&logoColor=white)](./Makefile)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 <a href="https://trendshift.io/repositories/14699" target="_blank"><img src="https://trendshift.io/api/badge/repositories/14699" alt="bytedance%2Fdeer-flow | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
-> On February 28th, 2026, DeerFlow claimed the ðŸ† #1 spot on GitHub Trending following the launch of version 2. Thanks a million to our incredible community â€” you made this happen! ðŸ’ªðŸ”¥
+> On February 28th, 2026, DeerFlow claimed the ê°Å¸Ââ  #1 spot on GitHub Trending following the launch of version 2. Thanks a million to our incredible community ê¢â¬â you made this happen! ê°Å¸âÂªê°Å¸âÂ¥
 
-DeerFlow (**D**eep **E**xploration and **E**fficient **R**esearch **Flow**) is an open-source **super agent harness** that orchestrates **sub-agents**, **memory**, and **sandboxes** to do almost anything â€” powered by **extensible skills**.
+DeerFlow (**D**eep **E**xploration and **E**fficient **R**esearch **Flow**) is an open-source **super agent harness** that orchestrates **sub-agents**, **memory**, and **sandboxes** to do almost anything ê¢â¬â powered by **extensible skills**.
 
 https://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18
 
 > [!NOTE]
-> **DeerFlow 2.0 is a ground-up rewrite.** It shares no code with v1. If you're looking for the original Deep Research framework, it's maintained on the [`1.x` branch](https://github.com/bytedance/deer-flow/tree/main-1.x) â€” contributions there are still welcome. Active development has moved to 2.0.
+> **DeerFlow 2.0 is a ground-up rewrite.** It shares no code with v1. If you're looking for the original Deep Research framework, it's maintained on the [`1.x` branch](https://github.com/bytedance/deer-flow/tree/main-1.x) ê¢â¬â contributions there are still welcome. Active development has moved to 2.0.
 
 ## Official Website
 
@@ -28,11 +28,11 @@ Learn more and see **real demos** on our [**official website**](https://deerflow
 
 ## Coding Plan from ByteDance Volcengine
 
-<img width="4808" height="2400" alt="è‹±æ–‡æ–¹èˆŸ" src="https://github.com/user-attachments/assets/2ecc7b9d-50be-4185-b1f7-5542d222fb2d" />
+<img width="4808" height="2400" alt="ê¨â¹Â±ê¦ââ¡ê¦âÂ¹ê¨ËÅ¸" src="https://github.com/user-attachments/assets/2ecc7b9d-50be-4185-b1f7-5542d222fb2d" />
 
 - We strongly recommend using Doubao-Seed-2.0-Code, DeepSeek v3.2 and Kimi 2.5 to run DeerFlow
 - [Learn more](https://www.byteplus.com/en/activity/codingplan?utm_campaign=deer_flow&utm_content=deer_flow&utm_medium=devrel&utm_source=OWO&utm_term=deer_flow)
-- [ä¸­å›½å¤§é™†åœ°åŒºçš„å¼€å‘è€…è¯·ç‚¹å‡»è¿™é‡Œ](https://www.volcengine.com/activity/codingplan?utm_campaign=deer_flow&utm_content=deer_flow&utm_medium=devrel&utm_source=OWO&utm_term=deer_flow)
+- [äÂ¸Â­ê¥âºÂ½ê¥Â¤Â§éâ¢â ê¥ÅÂ°ê¥ÅÂºê§Å¡âê¥Â¼â¬ê¥Ââê¨â¬â¦ê¨Â¯Â·ê§âÂ¹ê¥â¡Â»ê¨Â¿â¢éâ¡Å](https://www.volcengine.com/activity/codingplan?utm_campaign=deer_flow&utm_content=deer_flow&utm_medium=devrel&utm_source=OWO&utm_term=deer_flow)
 
 ## InfoQuest
 
@@ -48,7 +48,7 @@ DeerFlow has newly integrated the intelligent search and crawling toolset indepe
 
 ## Table of Contents
 
-- [ðŸ¦Œ DeerFlow - 2.0](#-deerflow---20)
+- [ê°Å¸Â¦Å DeerFlow - 2.0](#-deerflow---20)
   - [Official Website](#official-website)
   - [Coding Plan from ByteDance Volcengine](#coding-plan-from-bytedance-volcengine)
   - [InfoQuest](#infoquest)
@@ -78,7 +78,7 @@ DeerFlow has newly integrated the intelligent search and crawling toolset indepe
   - [Recommended Models](#recommended-models)
   - [Embedded Python Client](#embedded-python-client)
   - [Documentation](#documentation)
-  - [âš ï¸ Security Notice](#ï¸-security-notice)
+  - [ê¢Å¡Â ê¯Â¸Â Security Notice](#ê¯Â¸Â-security-notice)
     - [Improper Deployment May Introduce Security Risks](#improper-deployment-may-introduce-security-risks)
     - [Security Recommendations](#security-recommendations)
   - [Contributing](#contributing)
@@ -190,7 +190,7 @@ That prompt is intended for coding agents. It tells the agent to clone the repo 
 
    - Codex CLI reads `~/.codex/auth.json`
    - Claude Code accepts `CLAUDE_CODE_OAUTH_TOKEN`, `ANTHROPIC_AUTH_TOKEN`, `CLAUDE_CODE_CREDENTIALS_PATH`, or `~/.claude/.credentials.json`
-   - ACP agent entries are separate from model providers â€” if you configure `acp_agents.codex`, point it at a Codex ACP adapter such as `npx -y @zed-industries/codex-acp`
+   - ACP agent entries are separate from model providers ê¢â¬â if you configure `acp_agents.codex`, point it at a Codex ACP adapter such as `npx -y @zed-industries/codex-acp`
    - On macOS, export Claude Code auth explicitly if needed:
 
    ```bash
@@ -295,22 +295,22 @@ On Windows, run the local development flow from Git Bash. Native `cmd.exe` and P
 
 DeerFlow supports multiple startup modes across two dimensions:
 
-- **Dev / Prod** â€” dev enables hot-reload; prod uses pre-built frontend
-- **Standard / Gateway** â€” standard uses a separate LangGraph server (4 processes); Gateway mode (experimental) embeds the agent runtime in the Gateway API (3 processes)
+- **Dev / Prod** ê¢â¬â dev enables hot-reload; prod uses pre-built frontend
+- **Standard / Gateway** ê¢â¬â standard uses a separate LangGraph server (4 processes); Gateway mode (experimental) embeds the agent runtime in the Gateway API (3 processes)
 
 | | **Local Foreground** | **Local Daemon** | **Docker Dev** | **Docker Prod** |
 |---|---|---|---|---|
-| **Dev** | `./scripts/serve.sh --dev`<br/>`make dev` | `./scripts/serve.sh --dev --daemon`<br/>`make dev-daemon` | `./scripts/docker.sh start`<br/>`make docker-start` | â€” |
-| **Dev + Gateway** | `./scripts/serve.sh --dev --gateway`<br/>`make dev-pro` | `./scripts/serve.sh --dev --gateway --daemon`<br/>`make dev-daemon-pro` | `./scripts/docker.sh start --gateway`<br/>`make docker-start-pro` | â€” |
-| **Prod** | `./scripts/serve.sh --prod`<br/>`make start` | `./scripts/serve.sh --prod --daemon`<br/>`make start-daemon` | â€” | `./scripts/deploy.sh`<br/>`make up` |
-| **Prod + Gateway** | `./scripts/serve.sh --prod --gateway`<br/>`make start-pro` | `./scripts/serve.sh --prod --gateway --daemon`<br/>`make start-daemon-pro` | â€” | `./scripts/deploy.sh --gateway`<br/>`make up-pro` |
+| **Dev** | `./scripts/serve.sh --dev`<br/>`make dev` | `./scripts/serve.sh --dev --daemon`<br/>`make dev-daemon` | `./scripts/docker.sh start`<br/>`make docker-start` | ê¢â¬â |
+| **Dev + Gateway** | `./scripts/serve.sh --dev --gateway`<br/>`make dev-pro` | `./scripts/serve.sh --dev --gateway --daemon`<br/>`make dev-daemon-pro` | `./scripts/docker.sh start --gateway`<br/>`make docker-start-pro` | ê¢â¬â |
+| **Prod** | `./scripts/serve.sh --prod`<br/>`make start` | `./scripts/serve.sh --prod --daemon`<br/>`make start-daemon` | ê¢â¬â | `./scripts/deploy.sh`<br/>`make up` |
+| **Prod + Gateway** | `./scripts/serve.sh --prod --gateway`<br/>`make start-pro` | `./scripts/serve.sh --prod --gateway --daemon`<br/>`make start-daemon-pro` | ê¢â¬â | `./scripts/deploy.sh --gateway`<br/>`make up-pro` |
 
 | Action | Local | Docker Dev | Docker Prod |
 |---|---|---|---|
 | **Stop** | `./scripts/serve.sh --stop`<br/>`make stop` | `./scripts/docker.sh stop`<br/>`make docker-stop` | `./scripts/deploy.sh down`<br/>`make down` |
-| **Restart** | `./scripts/serve.sh --restart [flags]` | `./scripts/docker.sh restart` | â€” |
+| **Restart** | `./scripts/serve.sh --restart [flags]` | `./scripts/docker.sh restart` | ê¢â¬â |
 
-> **Gateway mode** eliminates the LangGraph server process â€” the Gateway API handles agent execution directly via async tasks, managing its own concurrency.
+> **Gateway mode** eliminates the LangGraph server process ê¢â¬â the Gateway API handles agent execution directly via async tasks, managing its own concurrency.
 
 #### Why Gateway Mode?
 
@@ -319,17 +319,17 @@ In standard mode, DeerFlow runs a dedicated [LangGraph Platform](https://langcha
 | | Standard Mode | Gateway Mode |
 |---|---|---|
 | **Architecture** | Gateway (REST API) + LangGraph (agent runtime) | Gateway embeds agent runtime |
-| **Concurrency** | `--n-jobs-per-worker` per worker (requires license) | `--workers` Ã— async tasks (no per-worker cap) |
+| **Concurrency** | `--n-jobs-per-worker` per worker (requires license) | `--workers` êâ async tasks (no per-worker cap) |
 | **Containers / Processes** | 4 (frontend, gateway, langgraph, nginx) | 3 (frontend, gateway, nginx) |
 | **Resource usage** | Higher (two Python runtimes) | Lower (single Python runtime) |
 | **LangGraph Platform license** | Required for production images | Not required |
 | **Cold start** | Slower (two services to initialize) | Faster |
 
-Both modes are functionally equivalent â€” the same agents, tools, and skills work in either mode.
+Both modes are functionally equivalent ê¢â¬â the same agents, tools, and skills work in either mode.
 
 #### Docker Production Deployment
 
-`deploy.sh` supports building and starting separately. Images are mode-agnostic â€” runtime mode is selected at start time:
+`deploy.sh` supports building and starting separately. Images are mode-agnostic ê¢â¬â runtime mode is selected at start time:
 
 ```bash
 # One-step (build + start)
@@ -365,7 +365,7 @@ See the [MCP Server Guide](backend/docs/MCP_SERVER.md) for detailed instructions
 
 #### IM Channels
 
-DeerFlow supports receiving tasks from messaging apps. Channels auto-start when configured â€” no public IP required for any of them.
+DeerFlow supports receiving tasks from messaging apps. Channels auto-start when configured ê¢â¬â no public IP required for any of them.
 
 | Channel | Transport | Difficulty |
 |---------|-----------|------------|
@@ -479,15 +479,15 @@ WECOM_BOT_SECRET=your_bot_secret
 
 **Slack Setup**
 
-1. Create a Slack App at [api.slack.com/apps](https://api.slack.com/apps) â†’ Create New App â†’ From scratch.
+1. Create a Slack App at [api.slack.com/apps](https://api.slack.com/apps) ê¢â â Create New App ê¢â â From scratch.
 2. Under **OAuth & Permissions**, add Bot Token Scopes: `app_mentions:read`, `chat:write`, `im:history`, `im:read`, `im:write`, `files:write`.
-3. Enable **Socket Mode** â†’ generate an App-Level Token (`xapp-â€¦`) with `connections:write` scope.
+3. Enable **Socket Mode** ê¢â â generate an App-Level Token (`xapp-ê¢â¬Â¦`) with `connections:write` scope.
 4. Under **Event Subscriptions**, subscribe to bot events: `app_mention`, `message.im`.
 5. Set `SLACK_BOT_TOKEN` and `SLACK_APP_TOKEN` in `.env` and enable the channel in `config.yaml`.
 
 **Feishu / Lark Setup**
 
-1. Create an app on [Feishu Open Platform](https://open.feishu.cn/) â†’ enable **Bot** capability.
+1. Create an app on [Feishu Open Platform](https://open.feishu.cn/) ê¢â â enable **Bot** capability.
 2. Add permissions: `im:message`, `im:message.p2p_msg:readonly`, `im:resource`.
 3. Under **Events**, subscribe to `im.message.receive_v1` and select **Long Connection** mode.
 4. Copy the App ID and App Secret. Set `FEISHU_APP_ID` and `FEISHU_APP_SECRET` in `.env` and enable the channel in `config.yaml`.
@@ -522,7 +522,7 @@ Once a channel is connected, you can interact with DeerFlow directly from the ch
 | `/memory` | View memory |
 | `/help` | Show help |
 
-> Messages without a command prefix are treated as regular chat â€” DeerFlow creates a thread and responds conversationally.
+> Messages without a command prefix are treated as regular chat ê¢â¬â DeerFlow creates a thread and responds conversationally.
 
 #### LangSmith Tracing
 
@@ -562,13 +562,13 @@ For Docker deployments, tracing is disabled by default. Set `LANGSMITH_TRACING=t
 
 ## From Deep Research to Super Agent Harness
 
-DeerFlow started as a Deep Research framework â€” and the community ran with it. Since launch, developers have pushed it far beyond research: building data pipelines, generating slide decks, spinning up dashboards, automating content workflows. Things we never anticipated.
+DeerFlow started as a Deep Research framework ê¢â¬â and the community ran with it. Since launch, developers have pushed it far beyond research: building data pipelines, generating slide decks, spinning up dashboards, automating content workflows. Things we never anticipated.
 
-That told us something important: DeerFlow wasn't just a research tool. It was a **harness** â€” a runtime that gives agents the infrastructure to actually get work done.
+That told us something important: DeerFlow wasn't just a research tool. It was a **harness** ê¢â¬â a runtime that gives agents the infrastructure to actually get work done.
 
 So we rebuilt it from scratch.
 
-DeerFlow 2.0 is no longer a framework you wire together. It's a super agent harness â€” batteries included, fully extensible. Built on LangGraph and LangChain, it ships with everything an agent needs out of the box: a filesystem, memory, skills, sandbox-aware execution, and the ability to plan and spawn sub-agents for complex, multi-step tasks.
+DeerFlow 2.0 is no longer a framework you wire together. It's a super agent harness ê¢â¬â batteries included, fully extensible. Built on LangGraph and LangChain, it ships with everything an agent needs out of the box: a filesystem, memory, skills, sandbox-aware execution, and the ability to plan and spawn sub-agents for complex, multi-step tasks.
 
 Use it as-is. Or tear it apart and make it yours.
 
@@ -578,32 +578,32 @@ Use it as-is. Or tear it apart and make it yours.
 
 Skills are what make DeerFlow do *almost anything*.
 
-A standard Agent Skill is a structured capability module â€” a Markdown file that defines a workflow, best practices, and references to supporting resources. DeerFlow ships with built-in skills for research, report generation, slide creation, web pages, image and video generation, and more. But the real power is extensibility: add your own skills, replace the built-in ones, or combine them into compound workflows.
+A standard Agent Skill is a structured capability module ê¢â¬â a Markdown file that defines a workflow, best practices, and references to supporting resources. DeerFlow ships with built-in skills for research, report generation, slide creation, web pages, image and video generation, and more. But the real power is extensibility: add your own skills, replace the built-in ones, or combine them into compound workflows.
 
-Skills are loaded progressively â€” only when the task needs them, not all at once. This keeps the context window lean and makes DeerFlow work well even with token-sensitive models.
+Skills are loaded progressively ê¢â¬â only when the task needs them, not all at once. This keeps the context window lean and makes DeerFlow work well even with token-sensitive models.
 
 When you install `.skill` archives through the Gateway, DeerFlow accepts standard optional frontmatter metadata such as `version`, `author`, and `compatibility` instead of rejecting otherwise valid external skills.
 
-Tools follow the same philosophy. DeerFlow comes with a core toolset â€” web search, web fetch, file operations, bash execution â€” and supports custom tools via MCP servers and Python functions. Swap anything. Add anything.
+Tools follow the same philosophy. DeerFlow comes with a core toolset ê¢â¬â web search, web fetch, file operations, bash execution ê¢â¬â and supports custom tools via MCP servers and Python functions. Swap anything. Add anything.
 
 Gateway-generated follow-up suggestions now normalize both plain-string model output and block/list-style rich content before parsing the JSON array response, so provider-specific content wrappers do not silently drop suggestions.
 
 ```
 # Paths inside the sandbox container
 /mnt/skills/public
-â”œâ”€â”€ research/SKILL.md
-â”œâ”€â”€ report-generation/SKILL.md
-â”œâ”€â”€ slide-creation/SKILL.md
-â”œâ”€â”€ web-page/SKILL.md
-â””â”€â”€ image-generation/SKILL.md
+ê¢âÅê¢ââ¬ê¢ââ¬ research/SKILL.md
+ê¢âÅê¢ââ¬ê¢ââ¬ report-generation/SKILL.md
+ê¢âÅê¢ââ¬ê¢ââ¬ slide-creation/SKILL.md
+ê¢âÅê¢ââ¬ê¢ââ¬ web-page/SKILL.md
+ê¢ââê¢ââ¬ê¢ââ¬ image-generation/SKILL.md
 
 /mnt/skills/custom
-â””â”€â”€ your-custom-skill/SKILL.md      â† yours
+ê¢ââê¢ââ¬ê¢ââ¬ your-custom-skill/SKILL.md      ê¢â Â yours
 ```
 
 #### Claude Code Integration
 
-The `claude-to-deerflow` skill lets you interact with a running DeerFlow instance directly from [Claude Code](https://docs.anthropic.com/en/docs/claude-code). Send research tasks, check status, manage threads â€” all without leaving the terminal.
+The `claude-to-deerflow` skill lets you interact with a running DeerFlow instance directly from [Claude Code](https://docs.anthropic.com/en/docs/claude-code). Send research tasks, check status, manage threads ê¢â¬â all without leaving the terminal.
 
 **Install the skill**:
 
@@ -634,15 +634,15 @@ See [`skills/public/claude-to-deerflow/SKILL.md`](skills/public/claude-to-deerfl
 
 Complex tasks rarely fit in a single pass. DeerFlow decomposes them.
 
-The lead agent can spawn sub-agents on the fly â€” each with its own scoped context, tools, and termination conditions. Sub-agents run in parallel when possible, report back structured results, and the lead agent synthesizes everything into a coherent output.
+The lead agent can spawn sub-agents on the fly ê¢â¬â each with its own scoped context, tools, and termination conditions. Sub-agents run in parallel when possible, report back structured results, and the lead agent synthesizes everything into a coherent output.
 
-This is how DeerFlow handles tasks that take minutes to hours: a research task might fan out into a dozen sub-agents, each exploring a different angle, then converge into a single report â€” or a website â€” or a slide deck with generated visuals. One harness, many hands.
+This is how DeerFlow handles tasks that take minutes to hours: a research task might fan out into a dozen sub-agents, each exploring a different angle, then converge into a single report ê¢â¬â or a website ê¢â¬â or a slide deck with generated visuals. One harness, many hands.
 
 ### Sandbox & File System
 
 DeerFlow doesn't just *talk* about doing things. It has its own computer.
 
-Each task gets its own execution environment with a full filesystem view â€” skills, workspace, uploads, outputs. The agent reads, writes, and edits files. It can view images and, when configured safely, execute shell commands.
+Each task gets its own execution environment with a full filesystem view ê¢â¬â skills, workspace, uploads, outputs. The agent reads, writes, and edits files. It can view images and, when configured safely, execute shell commands.
 
 With `AioSandboxProvider`, shell execution runs inside isolated containers. With `LocalSandboxProvider`, file tools still map to per-thread directories on the host, but host `bash` is disabled by default because it is not a secure isolation boundary. Re-enable host bash only for fully trusted local workflows.
 
@@ -651,16 +651,16 @@ This is the difference between a chatbot with tool access and an agent with an a
 ```
 # Paths inside the sandbox container
 /mnt/user-data/
-â”œâ”€â”€ uploads/          â† your files
-â”œâ”€â”€ workspace/        â† agents' working directory
-â””â”€â”€ outputs/          â† final deliverables
+ê¢âÅê¢ââ¬ê¢ââ¬ uploads/          ê¢â Â your files
+ê¢âÅê¢ââ¬ê¢ââ¬ workspace/        ê¢â Â agents' working directory
+ê¢ââê¢ââ¬ê¢ââ¬ outputs/          ê¢â Â final deliverables
 ```
 
 ### Context Engineering
 
 **Isolated Sub-Agent Context**: Each sub-agent runs in its own isolated context. This means that the sub-agent will not be able to see the context of the main agent or other sub-agents. This is important to ensure that the sub-agent is able to focus on the task at hand and not be distracted by the context of the main agent or other sub-agents.
 
-**Summarization**: Within a session, DeerFlow manages context aggressively â€” summarizing completed sub-tasks, offloading intermediate results to the filesystem, compressing what's no longer immediately relevant. This lets it stay sharp across long, multi-step tasks without blowing the context window.
+**Summarization**: Within a session, DeerFlow manages context aggressively ê¢â¬â summarizing completed sub-tasks, offloading intermediate results to the filesystem, compressing what's no longer immediately relevant. This lets it stay sharp across long, multi-step tasks without blowing the context window.
 
 **Strict Tool-Call Recovery**: When a provider or middleware interrupts a tool-call loop, DeerFlow now strips provider-level raw tool-call metadata on forced-stop assistant messages and injects placeholder tool results for dangling calls before the next model invocation. This keeps OpenAI-compatible reasoning models that strictly validate `tool_call_id` sequences from failing with malformed history errors.
 
@@ -668,13 +668,13 @@ This is the difference between a chatbot with tool access and an agent with an a
 
 Most agents forget everything the moment a conversation ends. DeerFlow remembers.
 
-Across sessions, DeerFlow builds a persistent memory of your profile, preferences, and accumulated knowledge. The more you use it, the better it knows you â€” your writing style, your technical stack, your recurring workflows. Memory is stored locally and stays under your control.
+Across sessions, DeerFlow builds a persistent memory of your profile, preferences, and accumulated knowledge. The more you use it, the better it knows you ê¢â¬â your writing style, your technical stack, your recurring workflows. Memory is stored locally and stays under your control.
 
 Memory updates now skip duplicate fact entries at apply time, so repeated preferences and context do not accumulate endlessly across sessions.
 
 ## Recommended Models
 
-DeerFlow is model-agnostic â€” it works with any LLM that implements the OpenAI-compatible API. That said, it performs best with models that support:
+DeerFlow is model-agnostic ê¢â¬â it works with any LLM that implements the OpenAI-compatible API. That said, it performs best with models that support:
 
 - **Long context windows** (100k+ tokens) for deep research and multi-step tasks
 - **Reasoning capabilities** for adaptive planning and complex decomposition
@@ -698,7 +698,7 @@ for event in client.stream("hello"):
     if event.type == "messages-tuple" and event.data.get("type") == "ai":
         print(event.data["content"])
 
-# Configuration & management â€” returns Gateway-aligned dicts
+# Configuration & management ê¢â¬â returns Gateway-aligned dicts
 models = client.list_models()        # {"models": [...]}
 skills = client.list_skills()        # {"skills": [...]}
 client.update_skill("web-search", enabled=True)
@@ -714,11 +714,11 @@ All dict-returning methods are validated against Gateway Pydantic response model
 - [Architecture Overview](backend/CLAUDE.md) - Technical architecture details
 - [Backend Architecture](backend/README.md) - Backend architecture and API reference
 
-## âš ï¸ Security Notice
+## ê¢Å¡Â ê¯Â¸Â Security Notice
 
 ### Improper Deployment May Introduce Security Risks
 
-DeerFlow has key high-privilege capabilities including **system command execution, resource operations, and business logic invocation**, and is designed by default to be **deployed in a local trusted environment (accessible only via the 127.0.0.1 loopback interface)**. If you deploy the agent in untrusted environments â€” such as LAN networks, public cloud servers, or other multi-endpoint accessible environments â€” without strict security measures, it may introduce security risks, including:
+DeerFlow has key high-privilege capabilities including **system command execution, resource operations, and business logic invocation**, and is designed by default to be **deployed in a local trusted environment (accessible only via the 127.0.0.1 loopback interface)**. If you deploy the agent in untrusted environments ê¢â¬â such as LAN networks, public cloud servers, or other multi-endpoint accessible environments ê¢â¬â without strict security measures, it may introduce security risks, including:
 
 - **Unauthorized illegal invocation**: Agent functionality could be discovered by unauthorized third parties or malicious internet scanners, triggering bulk unauthorized requests that execute high-risk operations such as system commands and file read/write, potentially causing serious security consequences.
 - **Compliance and legal risks**: If the agent is illegally invoked to conduct cyberattacks, data theft, or other illegal activities, it may result in legal liability and compliance risks.
@@ -769,4 +769,4 @@ Your unwavering commitment and expertise have been the driving force behind Deer
 
 ---
 
-Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHê TDS - ARCKHÉe

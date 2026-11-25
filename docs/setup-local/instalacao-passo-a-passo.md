@@ -1,13 +1,13 @@
-# Instalação do DeerFlow — passo a passo
+# Instalaçêo do DeerFlow — passo a passo
 
-Histórico completo do processo de instalação, com contexto e troubleshooting.
+Histórico completo do processo de instalaçêo, com contexto e troubleshooting.
 Para um guia curto "só os comandos", veja [`resumo-instalacao.md`](./resumo-instalacao.md).
 
 **Cenário alvo:**
 - Gateway mode (sem LangGraph Platform license)
 - LLM local via Ollama na máquina host
 - Uso pessoal, single-user
-- Sem exposição pública / sem auth adicional
+- Sem exposiçêo pública / sem auth adicional
 
 ---
 
@@ -15,7 +15,7 @@ Para um guia curto "só os comandos", veja [`resumo-instalacao.md`](./resumo-ins
 
 ### Software
 
-| Ferramenta      | Versão mínima |
+| Ferramenta      | Versêo mínima |
 |-----------------|---------------|
 | Docker + Compose| recente       |
 | Python          | 3.12+         |
@@ -50,7 +50,7 @@ ollama --version
   ss -tlnp | grep 11434
   ```
 
-  Deve aparecer `0.0.0.0:11434`, não só `127.0.0.1`.
+  Deve aparecer `0.0.0.0:11434`, nêo só `127.0.0.1`.
 
 ---
 
@@ -67,7 +67,7 @@ cd deer-flow
 ## 3. Baixar os modelos no Ollama
 
 Antes de configurar o DeerFlow, garanta que os modelos que você vai referenciar
-no `config.yaml` já estão disponíveis no Ollama:
+no `config.yaml` já estêo disponíveis no Ollama:
 
 ```bash
 ollama list
@@ -80,7 +80,7 @@ Os modelos usados no `config.yaml` deste setup:
 - `deepseek-r1:14b` — reasoning specialist
 - `llama3.2:latest` — fast, usado para title/summarization
 
-Se algum não aparecer no `ollama list`, baixe com:
+Se algum nêo aparecer no `ollama list`, baixe com:
 
 ```bash
 ollama pull qwen3.5:35b-a3b
@@ -91,7 +91,7 @@ ollama pull llama3.2:latest
 
 ---
 
-## 4. Criar os arquivos de configuração
+## 4. Criar os arquivos de configuraçêo
 
 ### 4.1. `config.yaml` (raiz do projeto)
 
@@ -108,17 +108,17 @@ Pontos-chave do `config.yaml` para este cenário:
 - `title.model_name: llama3.2-fast` — usa modelo pequeno para títulos
 - `summarization.model_name: llama3.2-fast` — idem
 - `sandbox.use: deerflow.sandbox.local:LocalSandboxProvider` com
-  `allow_host_bash: true` (host = container gateway, então é isolado pelo
+  `allow_host_bash: true` (host = container gateway, entêo é isolado pelo
   próprio Docker)
 - `memory.enabled: true` — long-term memory ligada
 - `checkpointer.type: sqlite` — persistência entre restarts
-- `agents_api.enabled: true` — **importante**, senão a UI de agentes quebra
-  (ver seção de troubleshooting)
+- `agents_api.enabled: true` — **importante**, senêo a UI de agentes quebra
+  (ver seçêo de troubleshooting)
 
 ### 4.2. `.env` (raiz do projeto)
 
-Pode ficar vazio — neste setup não há API keys de LLM porque Ollama é local.
-Só crie o arquivo para o `make doctor` não reclamar:
+Pode ficar vazio — neste setup nêo há API keys de LLM porque Ollama é local.
+Só crie o arquivo para o `make doctor` nêo reclamar:
 
 ```bash
 touch .env
@@ -134,14 +134,14 @@ Copiar do template:
 cp frontend/.env.example frontend/.env
 ```
 
-Todas as variáveis do template são comentadas — os defaults (via nginx proxy)
+Todas as variáveis do template sêo comentadas — os defaults (via nginx proxy)
 funcionam para este cenário.
 
 ---
 
 ## 5. Instalar dependência do Ollama no backend
 
-O DeerFlow não traz `langchain-ollama` por padrão. Adicione:
+O DeerFlow nêo traz `langchain-ollama` por padrêo. Adicione:
 
 ```bash
 cd backend
@@ -152,9 +152,9 @@ cd ..
 Isso atualiza `backend/pyproject.toml` e `backend/uv.lock`. O build Docker
 subsequente já vai incluir o pacote na imagem.
 
-**Nota:** essa instalação vai para a venv local do host, o que satisfaz o
+**Nota:** essa instalaçêo vai para a venv local do host, o que satisfaz o
 `make doctor`. A imagem Docker é buildada do zero a partir do `pyproject.toml`
-quando você roda `make up-pro`, então também pega a dependência.
+quando você roda `make up-pro`, entêo também pega a dependência.
 
 ---
 
@@ -198,7 +198,7 @@ LocalSandboxProvider é o container gateway, isolado pelo próprio Docker.
 
 ---
 
-## 7. Subir em produção (Gateway mode)
+## 7. Subir em produçêo (Gateway mode)
 
 ```bash
 make up-pro
@@ -235,7 +235,7 @@ Deve retornar JSON com os 4 modelos configurados.
 No navegador: **http://localhost:2026**
 
 Da LAN (a partir de outra máquina): **http://IP-DO-SERVIDOR:2026**
-(o nginx está em `0.0.0.0:2026`, então qualquer IP da máquina funciona.)
+(o nginx está em `0.0.0.0:2026`, entêo qualquer IP da máquina funciona.)
 
 ---
 
@@ -243,7 +243,7 @@ Da LAN (a partir de outra máquina): **http://IP-DO-SERVIDOR:2026**
 
 ### 9.1. `Error: langchain-ollama not installed` no `make doctor`
 
-**Causa:** DeerFlow não traz a lib do Ollama por padrão.
+**Causa:** DeerFlow nêo traz a lib do Ollama por padrêo.
 
 **Fix:**
 ```bash
@@ -252,7 +252,7 @@ cd backend && uv add langchain-ollama
 
 ### 9.2. `frontend/.env found` com `!` (warning)
 
-**Causa:** a mensagem do doctor é enganosa — o `!` significa **não encontrado**.
+**Causa:** a mensagem do doctor é enganosa — o `!` significa **nêo encontrado**.
 
 **Fix:**
 ```bash
@@ -266,7 +266,7 @@ com erro de cliente. Logs do nginx mostram loop infinito de
 `GET /api/agents HTTP/1.1" 403`.
 
 **Causa:** `agents_api.enabled` estava `false` no `config.yaml`. O frontend
-tenta listar agentes, toma 403, entra em retry e estoura exceção no React.
+tenta listar agentes, toma 403, entra em retry e estoura exceçêo no React.
 
 **Fix:** editar `config.yaml`:
 
@@ -284,7 +284,7 @@ docker restart deer-flow-gateway
 Depois um **hard refresh** no navegador (`Ctrl+Shift+R`) para limpar o estado
 quebrado do React.
 
-### 9.4. Gateway não conecta no Ollama
+### 9.4. Gateway nêo conecta no Ollama
 
 **Sintoma:** chat dá erro de "connection refused" ou "model not found".
 
@@ -296,7 +296,7 @@ docker exec deer-flow-gateway curl -s http://host.docker.internal:11434/api/vers
 
 Se falhar:
 - Garanta que `OLLAMA_HOST=0.0.0.0:11434` está setado
-  (`systemctl edit ollama` e adicione na seção `[Service]`)
+  (`systemctl edit ollama` e adicione na seçêo `[Service]`)
 - Ou use o IP da bridge docker: `ip addr show docker0` → troca
   `host.docker.internal` pelo IP (tipo `172.17.0.1`) no `config.yaml`
 
@@ -305,7 +305,7 @@ Se falhar:
 **Causa:** o `docker compose restart` pede variáveis de ambiente
 (`DEER_FLOW_HOME`, `DEER_FLOW_REPO_ROOT`) que o `make up-pro` define em runtime.
 
-**Fix:** não use `docker compose restart`; use `docker restart` direto:
+**Fix:** nêo use `docker compose restart`; use `docker restart` direto:
 
 ```bash
 docker restart deer-flow-gateway
@@ -313,7 +313,7 @@ docker restart deer-flow-gateway
 
 ---
 
-## 10. Operação do dia a dia
+## 10. Operaçêo do dia a dia
 
 ```bash
 make up-pro           # subir
@@ -357,9 +357,9 @@ O DeerFlow pode usar as suas credenciais já autenticadas de **Codex CLI** e
 ao Ollama local.
 
 O `docker/docker-compose.yaml` já monta `~/.codex` e `~/.claude` nos containers
-como read-only — então é só:
+como read-only — entêo é só:
 
-1. Garantir que as CLIs estão autenticadas no host
+1. Garantir que as CLIs estêo autenticadas no host
    (`~/.codex/auth.json` e `~/.claude/.credentials.json` existem)
 2. Adicionar os blocos `models:` correspondentes no `config.yaml`
    (ver `modelos-remotos.md` para exemplos prontos)

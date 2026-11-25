@@ -12,7 +12,7 @@ Antes de qualquer coisa, vale separar dois eixos distintos:
 
 1. **Autonomia dentro de uma conversa** — você dá uma tarefa e o agente
    executa vários passos sem você guiar cada um. Isso está coberto em
-   [`usar-agentes.md`](./usar-agentes.md) na seção de Plan Mode + Subagents.
+   [`usar-agentes.md`](./usar-agentes.md) na seçêo de Plan Mode + Subagents.
 
 2. **Ser acionado sozinho** — o agente roda sem você abrir o navegador
    (cron, webhook, canal de mensageria, chamada de API). Este documento
@@ -22,7 +22,7 @@ Antes de qualquer coisa, vale separar dois eixos distintos:
 
 ## Caminhos disponíveis
 
-O DeerFlow **não tem scheduler nativo** (não existe um dashboard de
+O DeerFlow **nêo tem scheduler nativo** (nêo existe um dashboard de
 agendamentos dentro dele), mas oferece quatro pontos de entrada para
 disparar agentes externamente:
 
@@ -63,7 +63,7 @@ outra coisa". Canais suportados:
 | `/memory`  | Mostra a memória do agente      |
 | `/help`    | Ajuda                           |
 
-Mensagens sem prefixo são tratadas como chat normal.
+Mensagens sem prefixo sêo tratadas como chat normal.
 
 ### Amarrar um canal a um agente e modo específicos
 
@@ -105,7 +105,7 @@ TELEGRAM_BOT_TOKEN=123456:ABC-DEF...
    ```bash
    TELEGRAM_BOT_TOKEN=<seu token>
    ```
-5. Edite o `config.yaml` → seção `channels.telegram.enabled: true`
+5. Edite o `config.yaml` → seçêo `channels.telegram.enabled: true`
 6. Para descobrir seu `user_id` do Telegram, mande `/start` para
    `@userinfobot` e cole o número em `allowed_users`
 7. Reinicie o gateway:
@@ -122,13 +122,13 @@ Exemplo:
 - Canal **Telegram** → agente `briefings` (respostas curtas, formato
   bullet, sem código, otimizado para leitura em tela pequena)
 - Canal **Slack do time** → agente `team-assistant` (respostas em PT-BR,
-  sem jargão, educado)
+  sem jargêo, educado)
 - Frontend web na mesa → agente `coder` / `pesquisador` (respostas
   longas, com blocos de código e relatórios completos)
 
 ---
 
-## 2. REST API — cron, webhooks, integração
+## 2. REST API — cron, webhooks, integraçêo
 
 O gateway expõe rotas que criam um run sem precisar de UI.
 
@@ -163,13 +163,13 @@ O gateway expõe rotas que criam um run sem precisar de UI.
 
 Campos relevantes do `configurable`:
 
-| Campo                 | Tipo   | Função                                         |
+| Campo                 | Tipo   | Funçêo                                         |
 |-----------------------|--------|------------------------------------------------|
 | `thread_id`           | string | Se omitido, cria thread nova. Se igual entre chamadas, preserva memória da conversa |
 | `assistant_id`        | string | Nome do agente (`lead_agent` ou custom agent)  |
 | `model_name`          | string | Força um modelo específico                     |
 | `is_plan_mode`        | bool   | Liga Plan Mode (TodoList)                      |
-| `subagent_enabled`    | bool   | Liga delegação para subagents                  |
+| `subagent_enabled`    | bool   | Liga delegaçêo para subagents                  |
 | `thinking_enabled`    | bool   | Liga thinking explícito do modelo              |
 | `recursion_limit`     | int    | Limite de recursões (default ~100)             |
 
@@ -208,7 +208,7 @@ Depois outro script lê o JSON, extrai o markdown e te manda por email
 ### Como usar `thread_id` fixo a favor
 
 Se o `thread_id` for o mesmo entre chamadas, a **memória e o histórico da
-conversa são preservados**. Você pode ter:
+conversa sêo preservados**. Você pode ter:
 
 - Thread `briefing-diario` — acumula contexto ao longo do tempo e
   lembra o que já cobriu
@@ -216,7 +216,7 @@ conversa são preservados**. Você pode ter:
   padrões do servidor
 - Thread `ideias-projeto-X` — um "caderno" temático que o agente mantém
 
-Como o DeerFlow tem sumarização automática, thread muito longa não
+Como o DeerFlow tem sumarizaçêo automática, thread muito longa nêo
 estoura contexto — ela é resumida periodicamente pelo `llama3.2-fast`
 (configurado como `summarization.model_name`) sem consumir quota dos
 modelos caros.
@@ -227,7 +227,7 @@ modelos caros.
 |-----------------------|---------------------------------------|
 | Cron do Linux         | `crontab -e` + `curl` para `/api/runs/wait` |
 | Systemd timer         | Service file disparando um script     |
-| Kubernetes CronJob    | Mesmo padrão em cluster               |
+| Kubernetes CronJob    | Mesmo padrêo em cluster               |
 | GitHub Actions        | Workflow `on: schedule` + `curl` ou action http |
 | n8n                   | HTTP Request node                     |
 | Zapier / Make         | Webhook de saída                      |
@@ -266,10 +266,10 @@ for event in client.stream(
 
 - Processar eventos Kafka / RabbitMQ e disparar agentes
 - Rodar como parte de um pipeline de ETL
-- Embutir num bot Discord / WhatsApp custom (que não é canal nativo)
+- Embutir num bot Discord / WhatsApp custom (que nêo é canal nativo)
 
 **Requer**: rodar dentro do ambiente Python do DeerFlow (precisa do
-`config.yaml` acessível e das deps instaladas). Não dá pra usar de fora
+`config.yaml` acessível e das deps instaladas). Nêo dá pra usar de fora
 do repositório sem construir um pacote próprio.
 
 ---
@@ -288,35 +288,35 @@ Quando ligada, o agente pode **criar e modificar skills** em
 `skills/custom/` por conta própria. É o nível mais alto de autonomia —
 o agente aprende e amplia suas próprias capacidades ao longo do tempo.
 
-**Por que fica desligado por padrão**: um agente com acesso a escrever
+**Por que fica desligado por padrêo**: um agente com acesso a escrever
 seus próprios prompts pode ficar estranho rápido. Um prompt ruim que ele
 mesmo escreveu pode levar ele a escrever prompts ainda piores. Tem um
-modelo de moderação opcional (`moderation_model_name`) que escaneia
+modelo de moderaçêo opcional (`moderation_model_name`) que escaneia
 skills antes de gravar, mas ainda é experimental.
 
-**Recomendação**: se quiser brincar, ligue numa sessão isolada (talvez
-até num clone do repositório), não em produção.
+**Recomendaçêo**: se quiser brincar, ligue numa sessêo isolada (talvez
+até num clone do repositório), nêo em produçêo.
 
 ---
 
 ## Limites reais do "sozinho"
 
-Sendo honesto sobre o que o DeerFlow **não** faz:
+Sendo honesto sobre o que o DeerFlow **nêo** faz:
 
-### Não tem scheduler nativo
+### Nêo tem scheduler nativo
 
 Você precisa de cron / systemd / Kubernetes CronJob externos. É
 intencional: deixa a responsabilidade onde o Linux já faz bem.
 
-### Não tem triggers de evento nativos
+### Nêo tem triggers de evento nativos
 
 Se você quer "quando chegar um email X, dispare o agente Y", precisa
-escrever o script que escuta emails e chama a API. Exceção: **canais IM**
-são triggers de mensagem prontos.
+escrever o script que escuta emails e chama a API. Exceçêo: **canais IM**
+sêo triggers de mensagem prontos.
 
-### Recursion limit e timeouts são reais
+### Recursion limit e timeouts sêo reais
 
-- **Recursion limit** default ~100 (configurável por run). Proteção
+- **Recursion limit** default ~100 (configurável por run). Proteçêo
   contra custo descontrolado.
 - **Subagent timeout** default 900s (15 min) para `general-purpose`,
   300s (5 min) para `bash`. No `config.yaml` deste setup subimos
@@ -336,7 +336,7 @@ quebrar em múltiplos runs ou subir os limites.
 1. Crie 2–3 custom agents via UI (`pesquisador`, `coder`, `escritor`)
    — veja [`criar-agentes.md`](./criar-agentes.md)
 2. Na aba de chat, **sempre ligue Plan Mode + Subagents** para tarefas
-   não-triviais
+   nêo-triviais
 3. Use `claude-opus` quando quiser qualidade máxima, `qwen3-moe` (Ollama)
    no dia a dia
 
