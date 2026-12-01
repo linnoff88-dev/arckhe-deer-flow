@@ -15,7 +15,7 @@ DeerFlow (**D**eep **E**xploration and **E**fficient **R**esearch **Flow**) — 
 https://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18
 
 > [!NOTE]
-> **DeerFlow 2.0 — проект переписан с нуля.** Общего кода с v1 нет. Если нужен оригинальный Deep Research фреймворк — он живёт в ветке [`1.x`](https://github.com/bytedance/deer-flow/tree/main-1.x), туда тоже принимают контрибьюты. Активная разработка идёт в 2.0.
+> **DeerFlow 2.0 — проект переписан с нуля.** Общего кода с v1 нет. Если нужен оригинальный Deep Research фреймворк — он живёт в ветке [`1.x`](https://github.com/bytedance/arckhe-deer-flow/tree/main-1.x), туда тоже принимают контрибьюты. Активная разработка идёт в 2.0.
 
 ## Официальный сайт
 
@@ -84,7 +84,7 @@ DeerFlow интегрирован с инструментарием для ум�
 Если вы используете Claude Code, Codex, Cursor, Windsurf или другой coding agent, просто отправьте ему эту фразу:
 
 ```text
-Если DeerFlow еще не клонирован, сначала клонируй его, а затем подготовь локальное окружение разработки по инструкции https://raw.githubusercontent.com/bytedance/deer-flow/main/Install.md
+Если DeerFlow еще не клонирован, сначала клонируй его, а затем подготовь локальное окружение разработки по инструкции https://raw.githubusercontent.com/bytedance/arckhe-deer-flow/main/Install.md
 ```
 
 Этот prompt предназначен для coding agent. Он просит агента при необходимости сначала клонировать репозиторий, предпочесть Docker, если он доступен, и в конце вернуть точную команду запуска и список недостающих настроек.
@@ -102,7 +102,7 @@ DeerFlow интегрирован с инструментарием для ум�
 
 2. **Сгенерировать локальные конфиги**
 
-   Из корня проекта (`deer-flow/`) запустите:
+   Из корня проекта (`arckhe-deer-flow/`) запустите:
 
    ```bash
    make config

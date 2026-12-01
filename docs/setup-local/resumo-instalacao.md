@@ -56,12 +56,12 @@ make up-pro
 | `frontend/.env`                             | Variáveis de ambiente do Next.js (defaults funcionam) |
 | `backend/pyproject.toml`                    | Dependências Python do backend (inclui `langchain-ollama`) |
 | `backend/uv.lock`                           | Lock file do uv                                     |
-| `backend/.deer-flow/memory.json`            | Memória de longo prazo global                       |
-| `backend/.deer-flow/USER.md`                | Perfil global — injetado em todos os agentes        |
-| `backend/.deer-flow/agents/{nome}/SOUL.md`  | Personalidade de um custom agent                    |
-| `backend/.deer-flow/agents/{nome}/config.yaml` | Modelo/skills específicos de um custom agent     |
-| `backend/.deer-flow/checkpoints.db`         | Estado das conversas (SQLite)                       |
-| `backend/.deer-flow/threads/{id}/`          | Arquivos de cada thread                             |
+| `backend/.arckhe-deer-flow/memory.json`            | Memória de longo prazo global                       |
+| `backend/.arckhe-deer-flow/USER.md`                | Perfil global — injetado em todos os agentes        |
+| `backend/.arckhe-deer-flow/agents/{nome}/SOUL.md`  | Personalidade de um custom agent                    |
+| `backend/.arckhe-deer-flow/agents/{nome}/config.yaml` | Modelo/skills específicos de um custom agent     |
+| `backend/.arckhe-deer-flow/checkpoints.db`         | Estado das conversas (SQLite)                       |
+| `backend/.arckhe-deer-flow/threads/{id}/`          | Arquivos de cada thread                             |
 | `skills/public/`                            | Skills que vêm com o DeerFlow                       |
 | `skills/custom/`                            | Skills customizadas (gitignored)                    |
 | `docker/docker-compose.yaml`                | Composiçêo dos containers em produçêo               |

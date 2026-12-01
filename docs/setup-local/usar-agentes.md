@@ -29,7 +29,7 @@ Combinações possíveis:
 | `escritor`        | `gemma4-31b`       | Redaçêo em PT-BR, geraçêo de texto fluente       |
 
 Se o custom agent tem `model:` declarado no próprio `config.yaml` (em
-`backend/.deer-flow/agents/{nome}/config.yaml`), esse valor **sobrepõe**
+`backend/.arckhe-deer-flow/agents/{nome}/config.yaml`), esse valor **sobrepõe**
 o dropdown do frontend — útil quando você quer garantir "este agente
 sempre usa Opus".
 
@@ -132,7 +132,7 @@ No frontend, você pode anexar arquivos ao chat:
   contexto do agente.
 - **Texto** (txt, md, csv, json, yaml, log) — passa direto.
 
-Os arquivos ficam em `backend/.deer-flow/threads/{thread_id}/user-data/uploads/`
+Os arquivos ficam em `backend/.arckhe-deer-flow/threads/{thread_id}/user-data/uploads/`
 do ponto de vista do host e em `/mnt/user-data/uploads/` de dentro do
 sandbox.
 
@@ -148,7 +148,7 @@ agente acumula **fatos sobre você** entre conversas:
 - Metas em andamento ("está escrevendo um curso sobre IA")
 
 Você pode ver e editar a memória pela UI (há uma página `/workspace/memory`
-ou similar) ou direto no arquivo `backend/.deer-flow/memory.json`.
+ou similar) ou direto no arquivo `backend/.arckhe-deer-flow/memory.json`.
 
 **Cuidado**: memória nêo é registro literal — é uma síntese que o LLM
 extrai das conversas. Ela pode conter interpretações erradas. Revise
@@ -177,10 +177,10 @@ A memória e os arquivos da thread sêo compartilhados — nada se perde.
 | Trocar modelo na conversa atual            | Dropdown de modelo no topo do chat                  |
 | Agente executar várias etapas sozinho      | **Plan Mode** + **Subagents** ligados               |
 | Agente pausar para perguntar algo          | Ele chama `ask_clarification` (automático)          |
-| Forçar modelo por agente                   | `model:` no `backend/.deer-flow/agents/{nome}/config.yaml` |
+| Forçar modelo por agente                   | `model:` no `backend/.arckhe-deer-flow/agents/{nome}/config.yaml` |
 | Mandar uma imagem                          | Anexar no chat (modelo precisa de `supports_vision`) |
 | Mandar um PDF / Word / PPT / Excel         | Anexar — conversêo para markdown é automática       |
-| Ver/editar a memória                       | Página Memory no frontend ou `backend/.deer-flow/memory.json` |
+| Ver/editar a memória                       | Página Memory no frontend ou `backend/.arckhe-deer-flow/memory.json` |
 
 ---
 

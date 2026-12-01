@@ -5,9 +5,9 @@
   --color-primary: #1a56db;
   --color-primary-dark: #1e3a8a;
   --color-primary-light: #3b82f6;
-  --color-secondary: #f59e0b;
+  --color-secondary: #6C67BD;
   --color-secondary-dark: #d97706;
-  --color-secondary-light: #fbbf24;
+  --color-secondary-light: #AA85B1;
 
   /* 中性色 */
   --color-white: #ffffff;
@@ -25,7 +25,7 @@
 
   /* 功能色 */
   --color-success: #10b981;
-  --color-warning: #f59e0b;
+  --color-warning: #6C67BD;
   --color-danger: #ef4444;
   --color-info: #3b82f6;
 

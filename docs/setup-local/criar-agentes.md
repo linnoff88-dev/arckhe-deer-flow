@@ -17,7 +17,7 @@ Para mudar o "espírito" global do lead agent (instruções que valem para
 qualquer agente), edite:
 
 ```
-backend/.deer-flow/USER.md
+backend/.arckhe-deer-flow/USER.md
 ```
 
 Esse arquivo é injetado no system prompt de **todos** os agentes
@@ -38,7 +38,7 @@ DeerFlow — você nêo está construindo um agente do zero, está criando uma
 Cada custom agent vive em:
 
 ```
-backend/.deer-flow/agents/{nome-do-agente}/
+backend/.arckhe-deer-flow/agents/{nome-do-agente}/
 ├── config.yaml       # modelo, skills permitidas, tools
 ├── SOUL.md           # personalidade / identidade
 ├── USER.md           # opcional — descriçêo pro usuário
@@ -88,7 +88,7 @@ dele é injetado no system prompt junto com o lead_agent prompt.
 diretamente:
 
 ```bash
-mkdir -p backend/.deer-flow/agents/meu-agente
+mkdir -p backend/.arckhe-deer-flow/agents/meu-agente
 ```
 
 Exemplo de `SOUL.md`:
@@ -112,7 +112,7 @@ Você é um assistente jurídico especializado em direito brasileiro.
 Exemplo de `config.yaml` do agente (opcional — tudo é opcional):
 
 ```yaml
-# backend/.deer-flow/agents/meu-agente/config.yaml
+# backend/.arckhe-deer-flow/agents/meu-agente/config.yaml
 model: qwen-agentic-72b        # força modelo específico (senêo herda)
 skills:                         # null = todas / [] = nenhuma / lista = só essas
   - deep-research
@@ -188,17 +188,17 @@ Isso é útil para rotear tarefas por custo/qualidade sem precisar lembrar de
 trocar o modelo manualmente:
 
 ```yaml
-# backend/.deer-flow/agents/code-reviewer/config.yaml
+# backend/.arckhe-deer-flow/agents/code-reviewer/config.yaml
 model: claude-opus          # tarefas críticas, qualidade máxima
 ```
 
 ```yaml
-# backend/.deer-flow/agents/pesquisador-offline/config.yaml
+# backend/.arckhe-deer-flow/agents/pesquisador-offline/config.yaml
 model: qwen-agentic-72b     # sempre local, zero custo externo
 ```
 
 ```yaml
-# backend/.deer-flow/agents/analista/config.yaml
+# backend/.arckhe-deer-flow/agents/analista/config.yaml
 model: claude-sonnet        # equilíbrio custo/qualidade
 ```
 
@@ -232,7 +232,7 @@ O que **nêo** ajuda:
 |--------------------------------------------|-----------------------------------------|
 | `config.yaml` (raiz)                       | Configuraçêo global (modelos, tools, etc.) |
 | `config.yaml` → `agents_api.enabled`       | Liga/desliga API de agentes (precisa ser `true`) |
-| `backend/.deer-flow/USER.md`               | Perfil global — injetado em todos os agentes |
-| `backend/.deer-flow/agents/{nome}/SOUL.md` | Personalidade do custom agent           |
-| `backend/.deer-flow/agents/{nome}/config.yaml` | Modelo/skills específicos do agente |
-| `backend/.deer-flow/agents/{nome}/memory.json` | Memória per-agent                    |
+| `backend/.arckhe-deer-flow/USER.md`               | Perfil global — injetado em todos os agentes |
+| `backend/.arckhe-deer-flow/agents/{nome}/SOUL.md` | Personalidade do custom agent           |
+| `backend/.arckhe-deer-flow/agents/{nome}/config.yaml` | Modelo/skills específicos do agente |
+| `backend/.arckhe-deer-flow/agents/{nome}/memory.json` | Memória per-agent                    |

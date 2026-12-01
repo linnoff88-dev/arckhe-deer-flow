@@ -18,7 +18,7 @@
   --border-light: #f1f5f9;
 
   --success-color: #10b981;
-  --warning-color: #f59e0b;
+  --warning-color: #6C67BD;
   --danger-color: #ef4444;
   --info-color: #3b82f6;
 
@@ -641,7 +641,7 @@ a:hover {
 }
 
 .opportunity-icon.food {
-  background: linear-gradient(135deg, #f59e0b, #d97706);
+  background: linear-gradient(135deg, #6C67BD, #d97706);
 }
 
 .opportunity-title {

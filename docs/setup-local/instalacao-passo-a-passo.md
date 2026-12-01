@@ -331,11 +331,11 @@ git pull && make up-pro               # atualizar DeerFlow
 |--------------------------------|------------------------------------------|
 | `config.yaml`                  | Config global                            |
 | `.env`                         | Secrets (vazio neste setup)              |
-| `backend/.deer-flow/memory.json` | Memória de longo prazo do usuário     |
-| `backend/.deer-flow/USER.md`   | Perfil global injetado em todos os agentes |
-| `backend/.deer-flow/agents/`   | Todos os custom agents (SOUL.md + config) |
-| `backend/.deer-flow/threads/`  | Arquivos e outputs de cada conversa      |
-| `backend/.deer-flow/checkpoints.db` | Estado das conversas (SQLite)       |
+| `backend/.arckhe-deer-flow/memory.json` | Memória de longo prazo do usuário     |
+| `backend/.arckhe-deer-flow/USER.md`   | Perfil global injetado em todos os agentes |
+| `backend/.arckhe-deer-flow/agents/`   | Todos os custom agents (SOUL.md + config) |
+| `backend/.arckhe-deer-flow/threads/`  | Arquivos e outputs de cada conversa      |
+| `backend/.arckhe-deer-flow/checkpoints.db` | Estado das conversas (SQLite)       |
 | `skills/custom/`               | Skills customizadas                      |
 
 Backup rápido:

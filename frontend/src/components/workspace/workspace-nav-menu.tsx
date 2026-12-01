@@ -120,7 +120,7 @@ export function WorkspaceNavMenu() {
                   </a>
                   <DropdownMenuSeparator />
                   <a
-                    href="https://github.com/bytedance/deer-flow/issues"
+                    href="https://github.com/bytedance/arckhe-deer-flow/issues"
                     target="_blank"
                     rel="noopener noreferrer"
                   >

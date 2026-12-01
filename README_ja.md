@@ -14,7 +14,7 @@ DeerFlow（**D**eep **E**xploration and **E**fficient **R**esearch **Flow**）�
 https://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18
 
 > [!NOTE]
-> **DeerFlow 2.0はゼロからの完全な書き直しです。** v1とコードを共有していません。オリジナルのDeep Researchフレームワークをお探しの場合は、[`1.x`ブランチ](https://github.com/bytedance/deer-flow/tree/main-1.x)で引き続きメンテナンスされています。現在の開発は2.0に移行しています。
+> **DeerFlow 2.0はゼロからの完全な書き直しです。** v1とコードを共有していません。オリジナルのDeep Researchフレームワークをお探しの場合は、[`1.x`ブランチ](https://github.com/bytedance/arckhe-deer-flow/tree/main-1.x)で引き続きメンテナンスされています。現在の開発は2.0に移行しています。
 
 ## 公式ウェブサイト
 
@@ -82,7 +82,7 @@ DeerFlowは、BytePlusが独自に開発したインテリジェント検索・�
 Claude Code、Codex、Cursor、Windsurf などの coding agent を使っているなら、次の一文をそのまま渡せます。
 
 ```text
-DeerFlow がまだ clone されていなければ先に clone してから、https://raw.githubusercontent.com/bytedance/deer-flow/main/Install.md に従ってローカル開発環境を初期化してください
+DeerFlow がまだ clone されていなければ先に clone してから、https://raw.githubusercontent.com/bytedance/arckhe-deer-flow/main/Install.md に従ってローカル開発環境を初期化してください
 ```
 
 このプロンプトは coding agent 向けです。必要なら先にリポジトリを clone し、Docker が使える場合は Docker を優先して初期セットアップを行い、最後に次の起動コマンドと不足している設定項目だけを返します。
@@ -100,7 +100,7 @@ DeerFlow がまだ clone されていなければ先に clone してから、htt
 
 2. **ローカル設定ファイルの生成**
 
-   プロジェクトルートディレクトリ（`deer-flow/`）から以下を実行します：
+   プロジェクトルートディレクトリ（`arckhe-deer-flow/`）から以下を実行します：
 
    ```bash
    make config

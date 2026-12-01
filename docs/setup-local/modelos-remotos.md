@@ -133,17 +133,17 @@ Combine com **custom agents** para forçar um modelo específico por persona,
 sem ter que lembrar de trocar o dropdown:
 
 ```yaml
-# backend/.deer-flow/agents/code-reviewer/config.yaml
+# backend/.arckhe-deer-flow/agents/code-reviewer/config.yaml
 model: claude-opus     # este agente sempre usa Opus
 ```
 
 ```yaml
-# backend/.deer-flow/agents/pesquisador-offline/config.yaml
+# backend/.arckhe-deer-flow/agents/pesquisador-offline/config.yaml
 model: qwen-agentic-72b    # este agente sempre roda local
 ```
 
 ```yaml
-# backend/.deer-flow/agents/analista-rapido/config.yaml
+# backend/.arckhe-deer-flow/agents/analista-rapido/config.yaml
 model: claude-sonnet       # equilibrio qualidade/custo
 ```
 
