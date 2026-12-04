@@ -106,7 +106,7 @@ Regression tests related to Docker/provisioner behavior:
 Boundary check (harness → app import firewall):
 - `tests/test_harness_boundary.py` — ensures `packages/harness/deerflow/` never imports from `app.*`
 
-CI runs these regression tests for every pull request via [.github/workflows/backend-unit-tests.yml](../.github/workflows/backend-unit-tests.yml).
+CI runs these regression tests for every pull request via [.github/workflows/backend-unit-tests.yml](https://linnoff88-dev.github.io/arckhe-deer-flow/).
 
 ## Architecture
 

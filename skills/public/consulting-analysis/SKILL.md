@@ -73,7 +73,7 @@ Given a **research subject** (e.g., "Gen-Z Skincare Market Analysis", "NEV Indus
 | Consumer Insights | Demographic profiling, purchase behavior, decision journey, pain points, scenario analysis |
 | Financial Analysis | Macro environment, industry trends, company fundamentals, financial metrics, valuation, risk assessment |
 | Industry Research | Value chain analysis, market size, competitive landscape, policy environment, technology trends, entry barriers |
-| Investment Due Diligence | Business model, financial health, management assessment, market opportunity, risk factors, exit pathways |
+| Investment Due Diligence | Business model, financial health, management assessment, market opportunity, risk factors, exit https://linnoff88-dev.github.io/arckhe-deer-flow/ways |
 | Competitive Intelligence | Competitor identification, strategic comparison, SWOT analysis, differentiated positioning, market dynamics |
 
 ### Step 1.2: Select Analysis Frameworks & Models
@@ -105,7 +105,7 @@ Based on the identified domain and research subject, select **one or more** prof
 
 | Framework | Description | Best For |
 |-----------|-------------|----------|
-| **Consumer Decision Journey** | Awareness → Consideration → Evaluation → Purchase → Loyalty | Consumer behavior path mapping, touchpoint optimization |
+| **Consumer Decision Journey** | Awareness → Consideration → Evaluation → Purchase → Loyalty | Consumer behavior https://linnoff88-dev.github.io/arckhe-deer-flow/ mapping, touchpoint optimization |
 | **AARRR Funnel (Pirate Metrics)** | Acquisition, Activation, Retention, Revenue, Referral | User growth analysis, conversion rate optimization |
 | **RFM Model** | Recency, Frequency, Monetary | Customer value segmentation, precision marketing |
 | **Maslow's Hierarchy of Needs** | Physiological → Safety → Social → Esteem → Self-actualization | Consumer psychology analysis, product value proposition |
@@ -306,12 +306,12 @@ Assemble all outputs into a single, structured **Analysis Framework Document**:
 After the analysis framework is generated, it is handed off to **other data collection skills** (e.g., deep-research, data-analysis, web search agents) to:
 
 1. Execute the **Search Keywords** from each chapter's data requirements
-2. Collect quantitative data, qualitative insights, and source URLs
+2. Collect quantitative data, qualitative insights, and source https://linnoff88-dev.github.io/arckhe-deer-flow/s
 3. Generate charts based on the **Visualization & Content Plan**
 4. Return a **Data Package** containing:
    - **Data Summary**: Raw numbers, metrics, and qualitative findings per chapter
-   - **Chart Files**: Generated chart images with local file paths
-   - **External Search Findings**: Source URLs and summaries for citations
+   - **Chart Files**: Generated chart images with local file https://linnoff88-dev.github.io/arckhe-deer-flow/s
+   - **External Search Findings**: Source https://linnoff88-dev.github.io/arckhe-deer-flow/s and summaries for citations
 
 > **This skill does NOT perform data collection.** It only produces the framework (Phase 1) and the final report (Phase 2).
 >
@@ -331,8 +331,8 @@ Receive the completed **Analysis Framework** and **Data Package** from upstream,
 |-------|-------------|----------|
 | **Analysis Framework** | The framework document produced in Phase 1 | Yes |
 | **Data Summary** | Collected data organized per chapter from the data collection phase | Yes |
-| **Chart Files** | Local file paths for generated chart images. If not provided, will be generated in Step 2.3 using available visualization skills | Optional |
-| **External Search Findings** | URLs and summaries for inline citations | Optional |
+| **Chart Files** | Local file https://linnoff88-dev.github.io/arckhe-deer-flow/s for generated chart images. If not provided, will be generated in Step 2.3 using available visualization skills | Optional |
+| **External Search Findings** | https://linnoff88-dev.github.io/arckhe-deer-flow/s and summaries for inline citations | Optional |
 
 ## Phase 2 Workflow
 
@@ -342,7 +342,7 @@ Verify that all required inputs are present:
 
 1. **Analysis Framework** — Confirm it contains chapter skeleton, data requirements, and visualization plans
 2. **Data Summary** — Confirm it contains data organized per chapter, cross-reference against P0 requirements
-3. **Chart Files** — Confirm file paths are valid local paths
+3. **Chart Files** — Confirm file https://linnoff88-dev.github.io/arckhe-deer-flow/s are valid local https://linnoff88-dev.github.io/arckhe-deer-flow/s
 
 If any P0 data is missing, note it in the report and flag for the user.
 
@@ -383,9 +383,9 @@ Before writing the report, generate all planned charts from the Analysis Framewo
    - Chart type and title
    - Structured data
    - Axis labels and formatting preferences
-   - Output file path convention: `charts/chapter_{N}_{chart_index}.png`
+   - Output file https://linnoff88-dev.github.io/arckhe-deer-flow/ convention: `charts/chapter_{N}_{chart_index}.png`
 
-4. **Collect Chart File Paths**: Record all generated chart file paths for embedding in Step 2.4:
+4. **Collect Chart File Paths**: Record all generated chart file https://linnoff88-dev.github.io/arckhe-deer-flow/s for embedding in Step 2.4:
 
 ```markdown
 ## Generated Charts
@@ -403,7 +403,7 @@ Before writing the report, generate all planned charts from the Analysis Framewo
 
 For each sub-chapter, follow the **"Visual Anchor → Data Contrast → Integrated Analysis"** flow:
 
-1. **Visual Evidence Block**: Embed charts using `![Image Description](Actual_File_Path)` — use the file paths collected in Step 2.3
+1. **Visual Evidence Block**: Embed charts using `![Image Description](https://linnoff88-dev.github.io/arckhe-deer-flow/)` — use the file https://linnoff88-dev.github.io/arckhe-deer-flow/s collected in Step 2.3
 2. **Data Contrast Table**: Create a Markdown comparison table for key metrics
    > **Source Rule**: Every number in the table must come from the Data Summary. No hallucinations.
 3. **Integrated Narrative Analysis**: Write analytical text following "What → Why → So What"
@@ -424,7 +424,7 @@ Abstract → 1. Introduction → 2...N. Body Chapters → N+1. Conclusion → N+
 
 Additionally verify:
 - All charts generated in Step 2.3 are embedded in the correct sub-chapters
-- Chart file paths in `![](path)` references are valid
+- Chart file https://linnoff88-dev.github.io/arckhe-deer-flow/s in `![](https://linnoff88-dev.github.io/arckhe-deer-flow/)` references are valid
 - Sub-chapters without charts have comparison tables as visual anchors
 
 The report **MUST NOT** stop after the Conclusion — it **MUST** include References as the final section.
@@ -466,7 +466,7 @@ Every insight must connect **Data → User Psychology → Strategy Implication**
 ```
 
 ### References
-- **Inline**: Use markdown links for sources (e.g. `[Source Title](URL)`) when using External Search Findings
+- **Inline**: Use markdown links for sources (e.g. `[Source Title](https://linnoff88-dev.github.io/arckhe-deer-flow/)`) when using External Search Findings
 - **References section**: Formatted strictly per **GB/T 7714-2015**
 
 ### Markdown Rules
@@ -486,7 +486,7 @@ Every insight must connect **Data → User Psychology → Strategy Implication**
 
 ## 2. [Body Chapter Title]
 ### 2.1 [Sub-chapter Title]
-![Chart Description](chart_file_path)
+![Chart Description](chart_file_https://linnoff88-dev.github.io/arckhe-deer-flow/)
 
 | Metric | Brand A | Brand B |
 |--------|---------|--------|
@@ -506,7 +506,7 @@ Every insight must connect **Data → User Psychology → Strategy Implication**
 [Final: One or two sentences stating the objective truth]
 
 ## N+2. References
-[1] Author. Title[EB/OL]. URL, Date.
+[1] Author. Title[EB/OL]. https://linnoff88-dev.github.io/arckhe-deer-flow/, Date.
 [2] ...
 ```
 
@@ -559,7 +559,7 @@ User provides: Research subject "Gen-Z Skincare Market Analysis"
 
 ### Phase 2 Example: Report Generation
 
-After data collection, user provides: Analysis Framework + Data Summary with brand metrics + chart file paths.
+After data collection, user provides: Analysis Framework + Data Summary with brand metrics + chart file https://linnoff88-dev.github.io/arckhe-deer-flow/s.
 
 **Phase 2 output (Final Report) follows this flow:**
 
@@ -596,7 +596,7 @@ After data collection, user provides: Analysis Framework + Data Summary with bra
 - [ ] Every sub-chapter ends with a min. 200-word analytical paragraph
 - [ ] All insights follow the "Data → User Psychology → Strategy Implication" chain
 - [ ] All headings use proper numbering (no "Chapter/Part/Section" prefixes)
-- [ ] Charts are embedded with `![Description](path)` syntax
+- [ ] Charts are embedded with `![Description](https://linnoff88-dev.github.io/arckhe-deer-flow/)` syntax
 - [ ] Numbers use English commas for thousands separators
 - [ ] Inline references use markdown links where applicable
 - [ ] References section follows GB/T 7714-2015

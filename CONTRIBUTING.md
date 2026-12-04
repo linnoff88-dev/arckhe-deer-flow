@@ -309,8 +309,8 @@ make test
 
 Every pull request triggers the following CI workflows:
 
-- **Backend unit tests** — [.github/workflows/backend-unit-tests.yml](.github/workflows/backend-unit-tests.yml)
-- **Frontend unit tests** — [.github/workflows/frontend-unit-tests.yml](.github/workflows/frontend-unit-tests.yml)
+- **Backend unit tests** — [https://linnoff88-dev.github.io/arckhe-deer-flow/](https://linnoff88-dev.github.io/arckhe-deer-flow/)
+- **Frontend unit tests** — [https://linnoff88-dev.github.io/arckhe-deer-flow/](https://linnoff88-dev.github.io/arckhe-deer-flow/)
 
 ## Code Style
 

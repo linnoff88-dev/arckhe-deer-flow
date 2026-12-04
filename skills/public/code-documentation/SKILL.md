@@ -93,7 +93,7 @@ Every project needs a README. Follow this structure:
 
 [One-line project description — what it does and why it matters]
 
-[![Badge](link)](#) [![Badge](link)](#)
+[![Badge](https://linnoff88-dev.github.io/arckhe-deer-flow/)](#) [![Badge](https://linnoff88-dev.github.io/arckhe-deer-flow/)](#)
 
 ## Features
 
@@ -124,7 +124,7 @@ Every project needs a README. Follow this structure:
 
 ## API Reference
 
-[Inline API reference for smaller projects OR link to generated docs]
+[Inline API reference for smaller projects OR https://linnoff88-dev.github.io/arckhe-deer-flow/ to generated docs]
 
 ## Configuration
 
@@ -150,7 +150,7 @@ Every project needs a README. Follow this structure:
 
 ## Contributing
 
-[Contribution guidelines or link to CONTRIBUTING.md]
+[Contribution guidelines or https://linnoff88-dev.github.io/arckhe-deer-flow/ to CONTRIBUTING.md]
 
 ## License
 
@@ -362,7 +362,7 @@ Ensure:
 - All referenced functions and classes exist in the code
 - All code examples use the correct function signatures
 - Version numbers match the project's actual version
-- All links (internal and external) are valid
+- All https://linnoff88-dev.github.io/arckhe-deer-flow/s (internal and external) are valid
 
 ## Documentation Style Guide
 

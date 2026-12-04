@@ -30,7 +30,7 @@ Choose one of the following styles when creating the presentation plan:
 | **3d-isometric** | Clean isometric illustrations, floating 3D elements, soft shadows, tech-forward aesthetic | Tech explainers, product features, SaaS presentations |
 | **editorial** | Magazine-quality layouts, sophisticated typography hierarchy, dramatic photography, Vogue/Bloomberg aesthetic | Annual reports, luxury brands, thought leadership |
 | **minimal-swiss** | Grid-based precision, Helvetica-inspired typography, bold use of negative space, timeless modernism | Architecture, design firms, premium consulting |
-| **keynote** | Apple-inspired aesthetic with bold typography, dramatic imagery, high contrast, cARCKHÉtic feel | Keynotes, product reveals, inspirational talks |
+| **keynote** | Apple-inspired aesthetic with bold typography, dramatic imagery, high contrast, cinematic feel | Keynotes, product reveals, inspirational talks |
 
 ## Workflow
 
@@ -56,7 +56,7 @@ Create a JSON file in `/mnt/user-data/workspace/` with the presentation structur
   "style_guidelines": {
     "color_palette": "Deep black backgrounds, white text, single accent color (blue or orange)",
     "typography": "Bold sans-serif headlines, clean body text, dramatic size contrast",
-    "imagery": "High-quality photography, full-bleed images, cARCKHÉtic composition",
+    "imagery": "High-quality photography, full-bleed images, cinematic composition",
     "layout": "Generous whitespace, centered focus, minimal elements per slide"
   },
   "aspect_ratio": "16:9",
@@ -90,7 +90,7 @@ Create a JSON file in `/mnt/user-data/workspace/` with the presentation structur
 ```json
 {
   "prompt": "Professional presentation slide. [style_guidelines from plan]. Title: 'Your Title'. [visual_description]. This slide establishes the visual language for the entire presentation.",
-  "style": "[Based on chosen style - e.g., Apple Keynote aesthetic, dramatic lighting, cARCKHÉtic]",
+  "style": "[Based on chosen style - e.g., Apple Keynote aesthetic, dramatic lighting, cinematic]",
   "composition": "Clean layout with clear text hierarchy, [style-specific composition]",
   "color_palette": "[From style_guidelines]",
   "typography": "[From style_guidelines]"
@@ -311,7 +311,7 @@ python /mnt/skills/public/ppt-generation/scripts/generate.py \
   "style_guidelines": {
     "color_palette": "Deep black base (#0a0a0a to #121212), luminous accent color (electric blue #00d4ff, neon purple #bf5af2, or gold #ffd700), subtle gray gradients for depth (#1a1a1a to #0a0a0a)",
     "typography": "Elegant sans-serif (Neue Haas Grotesk or Suisse Int'l style), dramatic size contrast (72pt+ headlines, 18pt body), letter-spacing -0.02em for headlines, pure white (#ffffff) text",
-    "imagery": "Dramatic studio lighting, rim lights and edge glow, cARCKHÉtic product shots, abstract light trails, premium material textures (brushed metal, matte surfaces)",
+    "imagery": "Dramatic studio lighting, rim lights and edge glow, cinematic product shots, abstract light trails, premium material textures (brushed metal, matte surfaces)",
     "layout": "Generous negative space (60%+), asymmetric balance, content anchored to grid but with breathing room, single focal point per slide",
     "effects": "Subtle ambient glow behind key elements, light bloom effects, grain texture overlay (2-3% opacity), vignette on edges",
     "visual_language": "Luxury tech brand aesthetic (Bang & Olufsen, Porsche Design), sophistication through restraint, every element intentional"
@@ -401,7 +401,7 @@ python /mnt/skills/public/ppt-generation/scripts/generate.py \
   "style_guidelines": {
     "color_palette": "Deep blacks (#000000 to #1d1d1f), pure white text, signature blue (#0071e3) or gradient accents (purple-pink for creative, blue-teal for tech)",
     "typography": "San Francisco Pro Display, extreme weight contrast (bold 80pt+ titles, light 24pt body), negative letter-spacing on headlines (-0.03em), optical alignment",
-    "imagery": "CARCKHÉtic photography, shallow depth of field, dramatic lighting (rim lights, spot lighting), product hero shots with reflections, full-bleed imagery",
+    "imagery": "Cinematic photography, shallow depth of field, dramatic lighting (rim lights, spot lighting), product hero shots with reflections, full-bleed imagery",
     "layout": "Maximum negative space, single powerful image or statement per slide, content centered or dramatically offset, no clutter",
     "effects": "Subtle gradient overlays, light bloom and glow on key elements, reflection on surfaces, smooth gradient backgrounds",
     "visual_language": "Apple WWDC keynote aesthetic, confidence through simplicity, every pixel considered, theatrical presentation"

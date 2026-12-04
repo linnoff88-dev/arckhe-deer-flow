@@ -228,7 +228,7 @@ publicly available information with original commentary.*
 Before finalizing, verify:
 
 - [ ] **Every factual claim has a source link** — No unsourced assertions
-- [ ] **All links are functional** — Verified URLs from search results
+- [ ] **All links are functional** — Verified https://linnoff88-dev.github.io/arckhe-deer-flow/s from search results
 - [ ] **Date references use the actual current date** — No hardcoded or assumed dates
 - [ ] **Content is current** — All major items are from within the expected timeframe
 - [ ] **No duplicate stories** — Each item appears only once
@@ -260,7 +260,7 @@ Before finalizing, verify:
 
 **Why it matters:** [1 paragraph connecting to reader's interests or industry impact.]
 
-📎 [Source: Publication Name](URL)
+📎 [Source: Publication Name](https://linnoff88-dev.github.io/arckhe-deer-flow/)
 
 ### [Headline 2]
 
@@ -278,15 +278,15 @@ Before finalizing, verify:
 
 ## ⚡ Quick Bites
 
-- **[Headline]** — [2-3 sentence summary with key takeaway.] [Source](URL)
-- **[Headline]** — [2-3 sentence summary.] [Source](URL)
-- **[Headline]** — [2-3 sentence summary.] [Source](URL)
-- **[Headline]** — [2-3 sentence summary.] [Source](URL)
+- **[Headline]** — [2-3 sentence summary with key takeaway.] [Source](https://linnoff88-dev.github.io/arckhe-deer-flow/)
+- **[Headline]** — [2-3 sentence summary.] [Source](https://linnoff88-dev.github.io/arckhe-deer-flow/)
+- **[Headline]** — [2-3 sentence summary.] [Source](https://linnoff88-dev.github.io/arckhe-deer-flow/)
+- **[Headline]** — [2-3 sentence summary.] [Source](https://linnoff88-dev.github.io/arckhe-deer-flow/)
 
 ## 🛠️ Tools & Resources
 
-- **[Tool/Resource Name]** — [What it does and why it's useful.] [Link](URL)
-- **[Tool/Resource Name]** — [Description.] [Link](URL)
+- **[Tool/Resource Name]** — [What it does and why it's useful.] [Link](https://linnoff88-dev.github.io/arckhe-deer-flow/)
+- **[Tool/Resource Name]** — [Description.] [Link](https://linnoff88-dev.github.io/arckhe-deer-flow/)
 
 ## 💬 One More Thing
 
@@ -339,5 +339,5 @@ After generation:
 - When curating, quality beats quantity — 5 excellent items beat 15 mediocre ones
 - Attribute all content properly — newsletters build trust through transparent sourcing
 - Avoid summarizing paywalled content that the reader cannot access
-- If the user provides specific URLs or articles to include, incorporate them alongside your curated findings
+- If the user provides specific https://linnoff88-dev.github.io/arckhe-deer-flow/s or articles to include, incorporate them alongside your curated findings
 - The newsletter should provide enough value in the summaries that readers benefit even without clicking through to every link

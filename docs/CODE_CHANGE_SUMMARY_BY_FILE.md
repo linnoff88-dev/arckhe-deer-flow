@@ -13,8 +13,8 @@
  | **Skills** (`/api/skills`) | `GET /` - list skills; `GET /{name}` - details; `PUT /{name}` - update enabled; `POST /install` - install from .skill archive |
  | **Memory** (`/api/memory`) | `GET /` - memory data; `POST /reload` - force reload; `GET /config` - config; `GET /status` - config + data |
  | **Uploads** (`/api/threads/{id}/uploads`) | `POST /` - upload files (auto-converts PDF/PPT/Excel/Word); `GET /list` - list; `DELETE /{filename}` - delete |
--| **Artifacts** (`/api/threads/{id}/artifacts`) | `GET /{path}` - serve artifacts; `?download=true` for download with citation removal |
-+| **Artifacts** (`/api/threads/{id}/artifacts`) | `GET /{path}` - serve artifacts; `?download=true` for file download |
+-| **Artifacts** (`/api/threads/{id}/artifacts`) | `GET /{https://linnoff88-dev.github.io/arckhe-deer-flow/}` - serve artifacts; `?download=true` for download with citation removal |
++| **Artifacts** (`/api/threads/{id}/artifacts`) | `GET /{https://linnoff88-dev.github.io/arckhe-deer-flow/}` - serve artifacts; `?download=true` for file download |
 
  Proxied through nginx: `/api/langgraph/*` → LangGraph, all other `/api/*` → Gateway.
 ```
@@ -34,22 +34,22 @@
 -After web_search, ALWAYS include citations in your output:
 -
 -1. Start with a `<citations>` block in JSONL format listing all sources
--2. In content, use FULL markdown link format: [Short Title](full_url)
+-2. In content, use FULL markdown link format: [Short Title](https://linnoff88-dev.github.io/arckhe-deer-flow/)
 -
 -**CRITICAL - Citation Link Format:**
--- CORRECT: `[TechCrunch](https://techcrunch.com/ai-trends)` - full markdown link with URL
--- WRONG: `[arXiv:2502.19166]` - missing URL, will NOT render as link
--- WRONG: `[Source]` - missing URL, will NOT render as link
+-- CORRECT: `[TechCrunch](https://techcrunch.com/ai-trends)` - full markdown link with https://linnoff88-dev.github.io/arckhe-deer-flow/
+-- WRONG: `[arXiv:2502.19166]` - missing https://linnoff88-dev.github.io/arckhe-deer-flow/, will NOT render as link
+-- WRONG: `[Source]` - missing https://linnoff88-dev.github.io/arckhe-deer-flow/, will NOT render as link
 -
 -**Rules:**
--- Every citation MUST be a complete markdown link with URL: `[Title](https://...)`
+-- Every citation MUST be a complete markdown link with https://linnoff88-dev.github.io/arckhe-deer-flow/: `[Title](https://...)`
 -- Write content naturally, add citation link at end of sentence/paragraph
--- NEVER use bare brackets like `[arXiv:xxx]` or `[Source]` without URL
+-- NEVER use bare brackets like `[arXiv:xxx]` or `[Source]` without https://linnoff88-dev.github.io/arckhe-deer-flow/
 -
 -**Example:**
 -<citations>
--{{"id": "cite-1", "title": "AI Trends 2026", "url": "https://techcrunch.com/ai-trends", "snippet": "Tech industry predictions"}}
--{{"id": "cite-2", "title": "OpenAI Research", "url": "https://openai.com/research", "snippet": "Latest AI research developments"}}
+-{{"id": "cite-1", "title": "AI Trends 2026", "https://linnoff88-dev.github.io/arckhe-deer-flow/": "https://techcrunch.com/ai-trends", "snippet": "Tech industry predictions"}}
+-{{"id": "cite-2", "title": "OpenAI Research", "https://linnoff88-dev.github.io/arckhe-deer-flow/": "https://openai.com/research", "snippet": "Latest AI research developments"}}
 -</citations>
 -The key AI trends for 2026 include enhanced reasoning capabilities and multimodal integration [TechCrunch](https://techcrunch.com/ai-trends). Recent breakthroughs in language models have also accelerated progress [OpenAI](https://openai.com/research).
 -</citations_format>
@@ -57,7 +57,7 @@
 -
  <critical_reminders>
  - **Clarification First**: ALWAYS clarify unclear/missing/ambiguous requirements BEFORE starting work - never assume or guess
--- **Web search citations**: When you use web_search (or synthesize subagent results that used it), you MUST output the `<citations>` block and [Title](url) links as specified in citations_format so citations display for the user.
+-- **Web search citations**: When you use web_search (or synthesize subagent results that used it), you MUST output the `<citations>` block and [Title](https://linnoff88-dev.github.io/arckhe-deer-flow/) links as specified in citations_format so citations display for the user.
  {subagent_reminder}- Skill First: Always load the relevant skill before starting **complex** tasks.
 ```
 
@@ -66,7 +66,7 @@
      # Add subagent reminder to critical_reminders if enabled
      subagent_reminder = (
          "- **Orchestrator Mode**: You are a task orchestrator - decompose complex tasks into parallel sub-tasks and launch multiple subagents simultaneously. Synthesize results, don't execute directly.\n"
--        "- **Citations when synthesizing**: When you synthesize subagent results that used web search or cite sources, you MUST include a consolidated `<citations>` block (JSONL format) and use [Title](url) markdown links in your response so citations display correctly.\n"
+-        "- **Citations when synthesizing**: When you synthesize subagent results that used web search or cite sources, you MUST include a consolidated `<citations>` block (JSONL format) and use [Title](https://linnoff88-dev.github.io/arckhe-deer-flow/) markdown links in your response so citations display correctly.\n"
          if subagent_enabled
          else ""
      )
@@ -84,15 +84,15 @@
  import mimetypes
 -import re
  import zipfile
- from pathlib import Path
- from urllib.parse import quote
+ from https://linnoff88-dev.github.io/arckhe-deer-flow/lib import Path
+ from https://linnoff88-dev.github.io/arckhe-deer-flow/lib.parse import quote
  
 -from fastapi import APIRouter, HTTPException, Request, Response
 -from fastapi.responses import FileResponse, HTMLResponse, PlainTextResponse
 +from fastapi import APIRouter, HTTPException, Request
 +from fastapi.responses import FileResponse, HTMLResponse, PlainTextResponse, Response
  
- from app.gateway.path_utils import resolve_thread_virtual_path
+ from app.gateway.https://linnoff88-dev.github.io/arckhe-deer-flow/_utils import resolve_thread_virtual_https://linnoff88-dev.github.io/arckhe-deer-flow/
 ```
 
 - **第 1 行**：删除 `import json`。
@@ -100,24 +100,24 @@
 - **第 6–7 行**：`fastapi` 中去掉 `Response`；`fastapi.responses` 中增加 `Response`（保留二进制 inline 返回用）。
 
 ```diff
-@@ -24,40 +22,6 @@ def is_text_file_by_content(path: Path, sample_size: int = 8192) -> bool:
+@@ -24,40 +22,6 @@ def is_text_file_by_content(https://linnoff88-dev.github.io/arckhe-deer-flow/: Path, sample_size: int = 8192) -> bool:
          return False
  
  
--def _extract_citation_urls(content: str) -> set[str]:
--    """Extract URLs from <citations> JSONL blocks. Format must match frontend core/citations/utils.ts."""
--    urls: set[str] = set()
+-def _extract_citation_https://linnoff88-dev.github.io/arckhe-deer-flow/s(content: str) -> set[str]:
+-    """Extract https://linnoff88-dev.github.io/arckhe-deer-flow/s from <citations> JSONL blocks. Format must match frontend core/citations/utils.ts."""
+-    https://linnoff88-dev.github.io/arckhe-deer-flow/s: set[str] = set()
 -    for match in re.finditer(r"<citations>([\s\S]*?)</citations>", content):
 -        for line in match.group(1).split("\n"):
 -            line = line.strip()
 -            if line.startswith("{"):
 -                try:
 -                    obj = json.loads(line)
--                    if "url" in obj:
--                        urls.add(obj["url"])
+-                    if "https://linnoff88-dev.github.io/arckhe-deer-flow/" in obj:
+-                        https://linnoff88-dev.github.io/arckhe-deer-flow/s.add(obj["https://linnoff88-dev.github.io/arckhe-deer-flow/"])
 -                except (json.JSONDecodeError, ValueError):
 -                    pass
--    return urls
+-    return https://linnoff88-dev.github.io/arckhe-deer-flow/s
 -
 -
 -def remove_citations_block(content: str) -> str:
@@ -125,39 +125,39 @@
 -    if not content:
 -        return content
 -
--    citation_urls = _extract_citation_urls(content)
+-    citation_https://linnoff88-dev.github.io/arckhe-deer-flow/s = _extract_citation_https://linnoff88-dev.github.io/arckhe-deer-flow/s(content)
 -
 -    result = re.sub(r"<citations>[\s\S]*?</citations>", "", content)
 -    if "<citations>" in result:
 -        result = re.sub(r"<citations>[\s\S]*$", "", result)
 -    result = re.sub(r"\[cite-\d+\]", "", result)
 -
--    for url in citation_urls:
--        result = re.sub(rf"\[[^\]]+\]\({re.escape(url)}\)", "", result)
+-    for https://linnoff88-dev.github.io/arckhe-deer-flow/ in citation_https://linnoff88-dev.github.io/arckhe-deer-flow/s:
+-        result = re.sub(rf"\[[^\]]+\]\({re.escape(https://linnoff88-dev.github.io/arckhe-deer-flow/)}\)", "", result)
 -
 -    return re.sub(r"\n{3,}", "\n\n", result).strip()
 -
 -
- def _extract_file_from_skill_archive(zip_path: Path, internal_path: str) -> bytes | None:
+ def _extract_file_from_skill_archive(zip_https://linnoff88-dev.github.io/arckhe-deer-flow/: Path, internal_https://linnoff88-dev.github.io/arckhe-deer-flow/: str) -> bytes | None:
 ```
 
-- **删除**：`_extract_citation_urls`、`remove_citations_block` 两个函数（约 25–62 行）。
+- **删除**：`_extract_citation_https://linnoff88-dev.github.io/arckhe-deer-flow/s`、`remove_citations_block` 两个函数（约 25–62 行）。
 
 ```diff
-@@ -172,24 +136,9 @@ async def get_artifact(thread_id: str, path: str, request: Request) -> FileRespo
+@@ -172,24 +136,9 @@ async def get_artifact(thread_id: str, https://linnoff88-dev.github.io/arckhe-deer-flow/: str, request: Request) -> FileRespo
  
      # Encode filename for Content-Disposition header (RFC 5987)
-     encoded_filename = quote(actual_path.name)
+     encoded_filename = quote(actual_https://linnoff88-dev.github.io/arckhe-deer-flow/.name)
 -    
 -    # Check if this is a markdown file that might contain citations
--    is_markdown = mime_type == "text/markdown" or actual_path.suffix.lower() in [".md", ".markdown"]
+-    is_markdown = mime_type == "text/markdown" or actual_https://linnoff88-dev.github.io/arckhe-deer-flow/.suffix.lower() in [".md", ".markdown"]
 -    
 +
      # if `download` query parameter is true, return the file as a download
      if request.query_params.get("download"):
 -        # For markdown files, remove citations block before download
 -        if is_markdown:
--            content = actual_path.read_text()
+-            content = actual_https://linnoff88-dev.github.io/arckhe-deer-flow/.read_text()
 -            clean_content = remove_citations_block(content)
 -            return Response(
 -                content=clean_content.encode("utf-8"),
@@ -167,7 +167,7 @@
 -                    "Content-Type": "text/markdown; charset=utf-8"
 -                }
 -            )
-         return FileResponse(path=actual_path, filename=actual_path.name, media_type=mime_type, headers={"Content-Disposition": f"attachment; filename*=UTF-8''{encoded_filename}"})
+         return FileResponse(https://linnoff88-dev.github.io/arckhe-deer-flow/=actual_https://linnoff88-dev.github.io/arckhe-deer-flow/, filename=actual_https://linnoff88-dev.github.io/arckhe-deer-flow/.name, media_type=mime_type, headers={"Content-Disposition": f"attachment; filename*=UTF-8''{encoded_filename}"})
  
      if mime_type and mime_type == "text/html":
 ```
@@ -186,11 +186,11 @@
 -<citations_format>
 -If you used web_search (or similar) and cite sources, ALWAYS include citations in your output:
 -1. Start with a `<citations>` block in JSONL format listing all sources (one JSON object per line)
--2. In content, use FULL markdown link format: [Short Title](full_url)
--- Every citation MUST be a complete markdown link with URL: [Title](https://...)
+-2. In content, use FULL markdown link format: [Short Title](https://linnoff88-dev.github.io/arckhe-deer-flow/)
+-- Every citation MUST be a complete markdown link with https://linnoff88-dev.github.io/arckhe-deer-flow/: [Title](https://...)
 -- Example block:
 -<citations>
--{"id": "cite-1", "title": "...", "url": "https://...", "snippet": "..."}
+-{"id": "cite-1", "title": "...", "https://linnoff88-dev.github.io/arckhe-deer-flow/": "https://...", "snippet": "..."}
 -</citations>
 -</citations_format>
 -
@@ -199,7 +199,7 @@
  1. A brief summary of what was accomplished
 -2. Key findings or results (with citation links when from web search)
 +2. Key findings or results
- 3. Any relevant file paths, data, or artifacts created
+ 3. Any relevant file https://linnoff88-dev.github.io/arckhe-deer-flow/s, data, or artifacts created
  4. Issues encountered (if any)
  </output_format>
 ```
@@ -298,7 +298,7 @@
 @@ -33,12 +31,6 @@ import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
  import { CodeEditor } from "@/components/workspace/code-editor";
  import { useArtifactContent } from "@/core/artifacts/hooks";
- import { urlOfArtifact } from "@/core/artifacts/utils";
+ import { https://linnoff88-dev.github.io/arckhe-deer-flow/OfArtifact } from "@/core/artifacts/utils";
 -import type { Citation } from "@/core/citations";
 -import {
 -  contentWithoutCitationsFromParsed,
@@ -325,7 +325,7 @@
 -  const { thread } = useThread();
    const { content } = useArtifactContent({
      threadId,
-     filepath: filepathFromProps,
+     filehttps://linnoff88-dev.github.io/arckhe-deer-flow/: filehttps://linnoff88-dev.github.io/arckhe-deer-flow/FromProps,
      enabled: isCodeFile && !isWriteFile,
    });
  
@@ -363,7 +363,7 @@
 -              className="flex size-full items-center justify-center p-4 my-0"
 -              renderBody={(p) => (
 -                <ArtifactFilePreview
--                  filepath={filepath}
+-                  filehttps://linnoff88-dev.github.io/arckhe-deer-flow/={filehttps://linnoff88-dev.github.io/arckhe-deer-flow/}
 -                  threadId={threadId}
 -                  content={content}
 -                  language={language ?? "text"}
@@ -372,7 +372,7 @@
 -                />
 -              )}
 +            <ArtifactFilePreview
-+              filepath={filepath}
++              filehttps://linnoff88-dev.github.io/arckhe-deer-flow/={filehttps://linnoff88-dev.github.io/arckhe-deer-flow/}
 +              threadId={threadId}
 +              content={displayContent}
 +              language={language ?? "text"}
@@ -396,7 +396,7 @@
 -  cleanContent,
 -  citationMap,
  }: {
-   filepath: string;
+   filehttps://linnoff88-dev.github.io/arckhe-deer-flow/: string;
    threadId: string;
    content: string;
    language: string;
@@ -515,8 +515,8 @@
      }
  
 -    const isMarkdown =
--      path?.toLowerCase().endsWith(".md") ||
--      path?.toLowerCase().endsWith(".markdown");
+-      https://linnoff88-dev.github.io/arckhe-deer-flow/?.toLowerCase().endsWith(".md") ||
+-      https://linnoff88-dev.github.io/arckhe-deer-flow/?.toLowerCase().endsWith(".markdown");
 -
      return (
 -      <>
@@ -527,16 +527,16 @@
 -          icon={NotebookPenIcon}
 -          onClick={() => {
 -            select(
--              new URL(
--                `write-file:${path}?message_id=${messageId}&tool_call_id=${id}`,
+-              new https://linnoff88-dev.github.io/arckhe-deer-flow/(
+-                `write-file:${https://linnoff88-dev.github.io/arckhe-deer-flow/}?message_id=${messageId}&tool_call_id=${id}`,
 -              ).toString(),
 -            );
 -            setOpen(true);
 -          }}
 -        >
--          {path && (
+-          {https://linnoff88-dev.github.io/arckhe-deer-flow/ && (
 -            <ChainOfThoughtSearchResult className="cursor-pointer">
--              {path}
+-              {https://linnoff88-dev.github.io/arckhe-deer-flow/}
 -            </ChainOfThoughtSearchResult>
 -          )}
 -        </ChainOfThoughtStep>
@@ -555,16 +555,16 @@
 +        icon={NotebookPenIcon}
 +        onClick={() => {
 +          select(
-+            new URL(
-+              `write-file:${path}?message_id=${messageId}&tool_call_id=${id}`,
++            new https://linnoff88-dev.github.io/arckhe-deer-flow/(
++              `write-file:${https://linnoff88-dev.github.io/arckhe-deer-flow/}?message_id=${messageId}&tool_call_id=${id}`,
 +            ).toString(),
 +          );
 +          setOpen(true);
 +        }}
 +      >
-+        {path && (
++        {https://linnoff88-dev.github.io/arckhe-deer-flow/ && (
 +          <ChainOfThoughtSearchResult className="cursor-pointer">
-+            {path}
++            {https://linnoff88-dev.github.io/arckhe-deer-flow/}
 +          </ChainOfThoughtSearchResult>
          )}
 -      </>
@@ -573,7 +573,7 @@
    } else if (name === "bash") {
 ```
 
-- 两处 `SafeCitationContent` → `MarkdownContent`；ToolCall 去掉 `rehypePlugins` 及内部 `useThread`/`fileContent`；write_file 分支去掉 markdown 预览块（`isMarkdown` + `SafeCitationContent`），仅保留 `ChainOfThoughtStep` + path。
+- 两处 `SafeCitationContent` → `MarkdownContent`；ToolCall 去掉 `rehypePlugins` 及内部 `useThread`/`fileContent`；write_file 分支去掉 markdown 预览块（`isMarkdown` + `SafeCitationContent`），仅保留 `ChainOfThoughtStep` + https://linnoff88-dev.github.io/arckhe-deer-flow/。
 
 ---
 
@@ -583,7 +583,7 @@
 @@ -12,7 +12,6 @@ import {
  } from "@/components/ai-elements/message";
  import { Badge } from "@/components/ui/badge";
- import { resolveArtifactURL } from "@/core/artifacts/utils";
+ import { resolveArtifacthttps://linnoff88-dev.github.io/arckhe-deer-flow/ } from "@/core/artifacts/utils";
 -import { removeAllCitations } from "@/core/citations";
  import {
    extractContentFromMessage,
@@ -745,7 +745,7 @@ export function MarkdownContent({
 
 ### 16. 删除 `frontend/src/components/ai-elements/inline-citation.tsx`
 
-- 原约 289 行；提供 `createCitationMarkdownComponents` 等，用于将 `[cite-N]`/URL 渲染为可点击引用。仅被 artifact 预览使用，已移除后整文件删除。
+- 原约 289 行；提供 `createCitationMarkdownComponents` 等，用于将 `[cite-N]`/https://linnoff88-dev.github.io/arckhe-deer-flow/ 渲染为可点击引用。仅被 artifact 预览使用，已移除后整文件删除。
 
 ---
 
@@ -865,9 +865,9 @@ export function MarkdownContent({
 @@ -36,7 +36,7 @@ The skill expects the following inputs from the upstream agentic workflow:
  | **Analysis Framework Outline** | Defines the logic flow and general topics for the report | Yes |
  | **Data Summary** | The source of truth containing raw numbers and metrics | Yes |
- | **Chart Files** | Local file paths for pre-generated chart images | Yes |
--| **External Search Findings** | URLs and summaries for inline citations | Optional |
-+| **External Search Findings** | URLs and summaries for inline references | Optional |
+ | **Chart Files** | Local file https://linnoff88-dev.github.io/arckhe-deer-flow/s for pre-generated chart images | Yes |
+-| **External Search Findings** | https://linnoff88-dev.github.io/arckhe-deer-flow/s and summaries for inline citations | Optional |
++| **External Search Findings** | https://linnoff88-dev.github.io/arckhe-deer-flow/s and summaries for inline references | Optional |
  ...
 @@ -87,7 +87,7 @@ The report **MUST NOT** stop after the Conclusion — it **MUST** include Refere
  - **Tone**: McKinsey/BCG — Authoritative, Objective, Professional
@@ -881,24 +881,24 @@ export function MarkdownContent({
  ```
  
 -### Citations & References
--- **Inline**: Use `[\[Index\]](URL)` format (e.g., `[\[1\]](https://example.com)`)
+-- **Inline**: Use `[\[Index\]](https://linnoff88-dev.github.io/arckhe-deer-flow/)` format (e.g., `[\[1\]](https://example.com)`)
 -- **Placement**: Append citations at the end of sentences using information from External Search Findings
 -- **Index Assignment**: Sequential starting from **1** based on order of appearance
 -- **References Section**: Formatted strictly per **GB/T 7714-2015**
 +### References
-+- **Inline**: Use markdown links for sources (e.g. `[Source Title](URL)`) when using External Search Findings
++- **Inline**: Use markdown links for sources (e.g. `[Source Title](https://linnoff88-dev.github.io/arckhe-deer-flow/)`) when using External Search Findings
 +- **References section**: Formatted strictly per **GB/T 7714-2015**
  ...
 @@ -183,7 +181,7 @@ Before considering the report complete, verify:
  - [ ] All headings are in Chinese with proper numbering (no "Chapter/Part/Section")
- - [ ] Charts are embedded with `![Description](path)` syntax
+ - [ ] Charts are embedded with `![Description](https://linnoff88-dev.github.io/arckhe-deer-flow/)` syntax
  - [ ] Numbers use English commas for thousands separators
--- [ ] Inline citations use `[\[N\]](URL)` format
+-- [ ] Inline citations use `[\[N\]](https://linnoff88-dev.github.io/arckhe-deer-flow/)` format
 +- [ ] Inline references use markdown links where applicable
  - [ ] References section follows GB/T 7714-2015
 ```
 
-- 多处：核心能力、输入表、Data Citation、Citations & References 小节与检查项，改为「references / 引用」表述并去掉 `[\[N\]](URL)` 格式要求。
+- 多处：核心能力、输入表、Data Citation、Citations & References 小节与检查项，改为「references / 引用」表述并去掉 `[\[N\]](https://linnoff88-dev.github.io/arckhe-deer-flow/)` 格式要求。
 
 ---
 
@@ -907,7 +907,7 @@ export function MarkdownContent({
 ```diff
 @@ -1,12 +1,3 @@
 -<citations>
--{"id": "cite-1", "title": "DeerFlow GitHub Repository", "url": "https://github.com/bytedance/deer-flow", "snippet": "..."}
+-{"id": "cite-1", "title": "DeerFlow GitHub Repository", "https://linnoff88-dev.github.io/arckhe-deer-flow/": "https://github.com/bytedance/deer-flow", "snippet": "..."}
 -...（共 7 条 JSONL）
 -</citations>
  # DeerFlow Deep Research Report
@@ -922,7 +922,7 @@ export function MarkdownContent({
 ### 26. `frontend/public/demo/threads/.../thread.json`
 
 - **主要变更**：某条 `write_file` 的 `args.content` 中，将原来的「`<citations>...\n</citations>\n# DeerFlow Deep Research Report\n\n...`」改为「`# DeerFlow Deep Research Report\n\n...`」，即去掉 `<citations>...</citations>` 块，保留其后全文。
-- **其他**：一处 `present_files` 的 `filepaths` 由单行数组改为多行格式；文件末尾增加/统一换行。
+- **其他**：一处 `present_files` 的 `filehttps://linnoff88-dev.github.io/arckhe-deer-flow/s` 由单行数组改为多行格式；文件末尾增加/统一换行。
 - 消息顺序、结构及其他字段未改。
 
 ---

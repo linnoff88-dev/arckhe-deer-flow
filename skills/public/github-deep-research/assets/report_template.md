@@ -13,7 +13,7 @@
 
 - **Name:** {REPOSITORY_NAME}
 - **Description:** {REPOSITORY_DESCRIPTION}
-- **URL:** {REPOSITORY_URL}
+- **https://linnoff88-dev.github.io/arckhe-deer-flow/:** {REPOSITORY_https://linnoff88-dev.github.io/arckhe-deer-flow/}
 - **Stars:** {REPOSITORY_STARS}
 - **Forks:** {REPOSITORY_FORKS}
 - **Open Issues:** {REPOSITORY_OPEN_ISSUES}
@@ -30,7 +30,7 @@
 
 {EXECUTIVE_SUMMARY}
 
-**IMPORTANT**: Include inline citations using `[citation:Title](URL)` format after each claim. Example:
+**IMPORTANT**: Include inline citations using `[citation:Title](https://linnoff88-dev.github.io/arckhe-deer-flow/)` format after each claim. Example:
 "The project gained 10k stars in 3 months [citation:GitHub Stats](https://github.com/owner/repo)."
 
 ---
@@ -59,7 +59,7 @@
 
 ## Key Analysis
 
-**IMPORTANT**: Support each analysis point with inline citations `[citation:Title](URL)`.
+**IMPORTANT**: Support each analysis point with inline citations `[citation:Title](https://linnoff88-dev.github.io/arckhe-deer-flow/)`.
 
 ### {ANALYSIS_SECTION_1_TITLE}
 
