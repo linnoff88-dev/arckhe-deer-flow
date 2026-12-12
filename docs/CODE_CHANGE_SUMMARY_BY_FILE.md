@@ -141,7 +141,7 @@
  def _extract_file_from_skill_archive(zip_https://linnoff88-dev.github.io/arckhe-deer-flow/: Path, internal_https://linnoff88-dev.github.io/arckhe-deer-flow/: str) -> bytes | None:
 ```
 
-- **删除**：`_extract_citation_https://linnoff88-dev.github.io/arckhe-deer-flow/s`、`remove_citations_block` 两个函数（约 25–62 行）。
+- **删除**：`_extract_citation_https://linnoff88-dev.github.io/ 两个函数（约 25–62 行）。
 
 ```diff
 @@ -172,24 +136,9 @@ async def get_artifact(thread_id: str, https://linnoff88-dev.github.io/arckhe-deer-flow/: str, request: Request) -> FileRespo
@@ -573,7 +573,7 @@
    } else if (name === "bash") {
 ```
 
-- 两处 `SafeCitationContent` → `MarkdownContent`；ToolCall 去掉 `rehypePlugins` 及内部 `useThread`/`fileContent`；write_file 分支去掉 markdown 预览块（`isMarkdown` + `SafeCitationContent`），仅保留 `ChainOfThoughtStep` + https://linnoff88-dev.github.io/arckhe-deer-flow/。
+- 两处 `SafeCitationContent` → `MarkdownContent`；ToolCall 去掉 `rehypePlugins` 及内部 `useThread`/`fileContent`；write_file 分支去掉 markdown 预览块（`isMarkdown` + `SafeCitationContent`），仅保留 `ChainOfThoughtStep` + https://linnoff88-dev.github.io/
 
 ---
 
